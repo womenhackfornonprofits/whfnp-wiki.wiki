@@ -5,6 +5,7 @@
 - [Tanya Powell](http://blog.tanyapowell.co.uk/)
 - [Elizabeth Chesters](http://echesters.co.uk/)
 - [Kriselda Rabino](https://medium.com/@krissygoround)
+- [Elianne Schutze](https://medium.com/@elianne)
 
 # Tech (Misc)
 - [Smashing Mag](https://www.smashingmagazine.com)
