@@ -15,6 +15,7 @@ This section is a high-level guide to help non-profits and volunteers carry a pr
   * Two week sprints
   * Virtual planning sessions
   * Monthly hack days and roadmapping
+  * Keep the WHFNP community updated
 * **[After The Project](https://github.com/womenhackfornonprofits/whfnp-wiki/wiki/Project-Delivery-Guidelines-(Pitch-to-Retrospective)#after-the-project)**
   * Demo deliverables, process and lessons Learnt
   * Retrospective
@@ -94,12 +95,29 @@ Here are some effective questions to focus on during the meeting:
 
 ## Monthly hack days and roadmapping
 
+## Keep the WHFNP community updated
+* Team reps give a project update at the WHFNP monthly meetup; including progress made and callouts for more volunteers if help is needed. These should ideally be recorded, uploaded to the WHFNP [YouTube channel]([YouTube channel](https://www.youtube.com/channel/UCY35gFHtIP7Qa9xonNnfnlA) and shared in the team [Slack](http://whfnp.slack.com) for a recap and for the benefit of those who can't attend.
+* Any deliverables should be celebrated - occasionally announce any wins in the team [Slack](http://whfnp.slack.com) #general channel. This ia a great way to boost team morale, give kudos to team members who deserve it and inspire others in the org
+* The team's GitHub wiki page should be constantly updated with active team members, project descriptions + relevant GitHub repos.
+* The team should make use of GitHub as much as possible for collaboration, including opening up issues for tasks needing completion, and labelled with `help wanted` and specific skills required to make it very easy for volunteers to pick up tasks. If tasks are available for people outside of the team to pick up, communicate that in the #general Slack channel with a link to your GitHub Issues page.
+
 ***
 
 # After The Project
 
 ## Demo deliverables, process and lessons Learnt
+As above, deliverables should be demo'ed and shared as the project progresses, however right at the end of a project, a big celebratory demo should be prepared for the next monthly meetup. The presentation can be in whatever format, but should ideally include a demo of the solutions built, an overview of how the team worked to get there (tools used, collaboration tips, etc) and lessons learnt.
 
 ## Retrospective
+These should be carried out with each sprint during the project, however it would be handy to share an overall summary of What Went Well? / What Could've Gone Better? / How Can We Improve for Next Time? on the projects wiki page.
 
 ## Share your stories
+
+Each project will result in a multitude of lessons learnt, interesting perspectives, new technology experiences etc. Everyone in the team should make an effort to share these and create a voice for themselves in the wider tech community. Ways you can do this:
+
+* **Write a blog post**. New to this? Check out the [open source slides from our blogging workshop](http://womenhackfornonprofits.github.io/whfnp-blogging-workshop/#/) and ask someone at WHFNP for advice on how to get started. PS. We have a [Medium publication](https://medium.com/women-hack-for-non-profits) we'd love you to contribute to!
+
+* **Prepare a talk to give at one of our monthlies**. Scared of public speaking? Perfect! Our monthly meetups are a friendly, supportive place to quash those fears and practice presenting to a nice, intimate group. Again, there are many WHFNP members who can help you get started. Just shout.
+
+* **Give a workshop**. Learning is even better when it's shared. We love skill-sharing and encouraging each other to learn something new. You don't need to be a "professional" at something to teach it to someone else. If anything, if you've just learnt something, it'll be easier to remember what helped you learn it effectively as a newbie. Challenge yourself and help others out while you do it. Again, our meetups are a great place to do this.
+
