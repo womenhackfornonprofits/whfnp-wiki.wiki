@@ -4,7 +4,7 @@ Fashion Revolution raise awareness of the true cost of fashion and show that tog
 
 WHFNP volunteers built a Fashion revolution Wall Django app to help raise awareness during Fashion Revolution Week. The wall pulled in twitter images submissions via a given hashtag to create a submission wall.
 
-## Find a Cure | [www.findacure.org.uk](http://www.findacure.org.uk/)
+## Findacure | [www.findacure.org.uk](http://www.findacure.org.uk/)
 #### Wordpress
 Findacure is a charity dedicated to building the fundamental diseases community to drive research and develop treatments. 
 
