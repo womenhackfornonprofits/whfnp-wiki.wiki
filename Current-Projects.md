@@ -1,4 +1,4 @@
-|[Pimp My Cause](#Pimp)  |[Jaspal's Voice](#Jaspal)   | [Women Hack For Non-Profits Internal Projects](#Women) |
+|[Pimp My Cause](#pimp-my-cause)  |[Jaspal's Voice](#jaspal's-voice)   | [Women Hack For Non-Profits Internal Projects](#Women) |
 | :-----: |:------:| :---------:|
 
 # Pimp My Cause
