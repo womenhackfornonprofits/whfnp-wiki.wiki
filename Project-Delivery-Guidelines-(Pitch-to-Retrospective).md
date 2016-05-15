@@ -3,19 +3,19 @@
 This section is a high-level guide to help non-profits and volunteers carry a project through from the initial pitch to the end of a project. It is a constant work-in-progress and always open to change the more projects we complete and learn from. 
 
 ## Outline:
-* **The Non-Profit Pitch**
+* **[The Non-Profit Pitch](https://github.com/womenhackfornonprofits/whfnp-wiki/wiki/Project-Delivery-Guidelines-(Pitch-to-Retrospective)#the-non-profit-pitch)**
   * Before the pitch
   * During the pitch
   * After the pitch
-* **The Initial Kickoff Meeting / Brainstorm**
+* **[The Initial Kickoff Meeting / Brainstorm](https://github.com/womenhackfornonprofits/whfnp-wiki/wiki/Project-Delivery-Guidelines-(Pitch-to-Retrospective)#the-initial-kickoff-meeting--brainstorm)**
   * Meeting goals
   * Format
   * Key questions, deliverables and next actions
-* **During The Project**
+* **[During The Project](https://github.com/womenhackfornonprofits/whfnp-wiki/wiki/Project-Delivery-Guidelines-(Pitch-to-Retrospective)#during-the-project)**
   * Two week sprints
   * Virtual planning sessions
   * Monthly hack days and roadmapping
-* **After The Project**
+* **[After The Project](https://github.com/womenhackfornonprofits/whfnp-wiki/wiki/Project-Delivery-Guidelines-(Pitch-to-Retrospective)#after-the-project)**
   * Demo deliverables, process and lessons Learnt
   * Retrospective
   * Share your stories
