@@ -6,7 +6,6 @@ Pimp My Cause connects marketers, researchers, and innovators who wish to volunt
 
 WHFNP volunteers are tackling a website rebuild project for this charity to modernise the technology stack and improve the site's user experience. Using PHP, Heroku, and Amazon Web Services, the end goal is to leave Pimp My Cause with a slick new website that is robust, sustainable, and capable of supporting the growth in its membership expected over the next few years.
 
-More info can be found [here](http://bit.ly/1SZdkg7), come join us on the #
 
 #### Technology Stack
 |   HTML  |   CSS  | JavaScript |
