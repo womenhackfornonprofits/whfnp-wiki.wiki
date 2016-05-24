@@ -43,12 +43,12 @@ ___
 ## Ruby
 
 ### Misc
-- [Ruby Koans](http://rubykoans.com/) - Small exercises covering the core concepts of the Ruby language
+- **[Ruby Koans](http://rubykoans.com/)** - Small exercises covering the core concepts of the Ruby language
 
 
 ### Rails
-- [Rails Tutorial](https://www.railstutorial.org/book) - Learn and build a real-world Rails app from scratch
-- [Mackenzie Child - 12x12 challenge](https://mackenziechild.me/12-in-12/) - Friendly videocasts to learn by creating clones of popular apps, e.g. Pinterest, Twitter
+- **[Rails Tutorial](https://www.railstutorial.org/book)** - Learn and build a real-world Rails app from scratch
+- **[Mackenzie Child - 12x12 challenge](https://mackenziechild.me/12-in-12/)** - Friendly videocasts to learn by creating clones of popular apps, e.g. Pinterest, Twitter
 ___
 
 ## Python
