@@ -4,8 +4,5 @@
 - [Liliana Kastilio](https://www.lilianakastilio.co.uk/)
 - [Corinne Wichmann](https://twitter.com/clawey) - Travel | Technology | Trying to make the world a better place
 
-## Team Leaders/Mentors
-
-
 ## Volunteers
 - [Emma Short](https://twitter.com/giverny7) - QA/tester
