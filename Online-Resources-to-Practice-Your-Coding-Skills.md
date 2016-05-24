@@ -11,13 +11,14 @@ There are many resources to learn coding and specific programming languages. Thi
 ___
 
 ## HTML & CSS
+- {fill me in}
 
 ___
 
 ## JavaScript
 
 ### Misc
-- {fill me in}
+- **[W3 JS exercises](http://www.w3resource.com/javascript-exercises/)** - step by step exercises
 
 ### Node.js (server-side)
 - {fill me in}
