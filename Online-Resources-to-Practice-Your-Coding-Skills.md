@@ -1,10 +1,12 @@
 # Online Resources to Practice Your Coding Skills
 
+There are many resources to learn coding and specific programming languages. This is a resource that lists places you can get your hands dirty and practice as you go. Please feel free to update this with any new finds!
+
 ## General
 - **[Codecademy](http://www.codecademy.com)** - Interactive coding lessons in many languages.
 - **[Exercism](http://exercism.io/)** - Download and solve practice problems in nearly 30 different languages, can receive feedback on submissions, for newbies and experienced programmers.
 - **[Odin free courses](http://www.theodinproject.com/courses)** - Step by step hands-on courses walking you through Web Development A-Z.
-- **[Learneroo](https://www.learneroo.com/) - Learn and solve challenges in your browser for many languages
+- **[Learneroo](https://www.learneroo.com/)** - Learn and solve challenges in your browser for many languages
 
 ___
 
@@ -40,11 +42,12 @@ ___
 ## Ruby
 
 ### Misc
-- {fill me in}
+- [Ruby Koans](http://rubykoans.com/) - Small exercises covering the core concepts of the Ruby language
+
 
 ### Rails
-- {fill me in}
-
+- [Rails Tutorial](https://www.railstutorial.org/book) - Learn and build a real-world Rails app from scratch
+- [Mackenzie Child - 12x12 challenge](https://mackenziechild.me/12-in-12/) - Friendly videocasts to learn by creating clones of popular apps, e.g. Pinterest, Twitter
 ___
 
 ## Python
