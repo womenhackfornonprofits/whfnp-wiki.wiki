@@ -2,9 +2,6 @@
 
 There are many resources to learn coding and specific programming languages. This is a resource that lists places you can get your hands dirty and practice as you go. Please feel free to update this with any new finds (exercises, tutorials, etc)!
 
-> *This page is editable by all members in the [womenhackfornonprofits](https://github.com/womenhackfornonprofits) GitHub organisation. If you're a member of WHFNP but not yet signed up to GitHub, please [create an account](https://help.github.com/articles/signing-up-for-a-new-github-account/) and give @krissy, @lili or @tanya your GitHub username via Slack.*
-
-
 | [General](#general) | [HTML & CSS](#html--css) | [JavaScript](#javascript) |
 | :-: | :-: | :-: | :-: |
 
