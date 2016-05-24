@@ -14,3 +14,7 @@
 
 - [Online, Hands-On Coding Practice](Online-Resources-to-Practice-Your-Coding-Skills)
 - [Blogs We Like](Blogs-We-Like)
+
+___
+
+*Pages are editable by all members in the [womenhackfornonprofits](https://github.com/womenhackfornonprofits) GitHub organisation. If you're a member of WHFNP but not yet signed up to GitHub, please [create an account](https://help.github.com/articles/signing-up-for-a-new-github-account/) and give @krissy, @lili or @tanya your GitHub username via Slack.*
