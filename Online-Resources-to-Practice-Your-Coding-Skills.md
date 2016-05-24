@@ -1,6 +1,6 @@
 # Online Resources to Practice Your Coding Skills
 
-There are many resources to learn coding and specific programming languages. This is a resource that lists places you can get your hands dirty and practice as you go. Please feel free to update this with any new finds!
+There are many resources to learn coding and specific programming languages. This is a resource that lists places you can get your hands dirty and practice as you go. Please feel free to update this with any new finds (exercises, tutorials, etc)!
 
 ## General
 - **[Codecademy](http://www.codecademy.com)** - Interactive coding lessons in many languages.
