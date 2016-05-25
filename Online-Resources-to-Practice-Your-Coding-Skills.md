@@ -23,6 +23,7 @@ ___
 - **[Introduction to Object Oriented CSS](https://www.smashingmagazine.com/2011/12/an-introduction-to-object-oriented-css-oocss/)** - Intro to OOCSS, what is it? Why should you use it? And how it can help improve code maintainability and website performance.
 - **[BEM 101](https://css-tricks.com/bem-101/)** - The Block, Element, Modifier methodology (commonly referred to as BEM) is a popular naming convention for classes in HTML and CSS. Developed by the team at Yandex.
 - **[CSS Plates](http://flukeout.github.io/)** - Fun game to learn and practice CSS.
+- **[MDN CSS Tutorials and Articles](https://developer.mozilla.org/en-US/docs/Web/CSS)** - great collection of all things CSS and general best practices.
 
 ___
 
