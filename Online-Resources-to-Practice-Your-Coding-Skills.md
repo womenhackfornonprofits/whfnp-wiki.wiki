@@ -13,11 +13,16 @@ There are many resources to learn coding and specific programming languages. Thi
 - **[Exercism](http://exercism.io/)** - Download and solve practice problems in nearly 30 different languages, can receive feedback on submissions, for newbies and experienced programmers.
 - **[Odin free courses](http://www.theodinproject.com/courses)** - Step by step hands-on courses walking you through Web Development A-Z.
 - **[Learneroo](https://www.learneroo.com/)** - Learn and solve challenges in your browser for many languages
+- **[Courseraorg/](https://www.coursera.org/)** - Free online university style courses.
 
 ___
 
 ## HTML & CSS
-- {fill me in}
+- **[From 0 to Front End Hero](https://medium.freecodecamp.com/from-zero-to-front-end-hero-part-1-7d4f7f0bff02)** - getting started with HTML & CSS and a great intro to some core concepts of web development.
+- **[Sass Tutorial]http://sass-lang.com/guide)** - Sass (a CSS pre-processor) introduction, usage and general concepts to get you started.
+- **[Introduction to Object Oriented CSS](https://www.smashingmagazine.com/2011/12/an-introduction-to-object-oriented-css-oocss/)** - Intro to OOCSS, what is it? Why should you use it? And how it can help improve code maintainability and website performance.
+- **[BEM 101](https://css-tricks.com/bem-101/)** - The Block, Element, Modifier methodology (commonly referred to as BEM) is a popular naming convention for classes in HTML and CSS. Developed by the team at Yandex.
+- **[CSS Plates](http://flukeout.github.io/) - Fun game to learn and practice CSS.
 
 ___
 
@@ -60,7 +65,7 @@ ___
 ## Python
 
 ### Misc
-- {fill me in}
+- [An Introduction to Interactive Programming in Python](https://www.coursera.org/courses?languages=en&query=python) - Fun online course to learn python and make fun games at the same time.
 
 ### Django
 - **[Official Django Docs: Writing your first Django app](https://docs.djangoproject.com/en/1.9/intro/tutorial01/)** - Install and setup Django from scratch and start creating your first app.
