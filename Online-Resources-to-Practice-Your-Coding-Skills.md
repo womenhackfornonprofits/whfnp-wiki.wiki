@@ -63,7 +63,8 @@ ___
 - {fill me in}
 
 ### Django
-- {fill me in}
+- **[Official Django Docs: Writing your first Django app](https://docs.djangoproject.com/en/1.9/intro/tutorial01/)** - Install and setup Django from scratch and start creating your first app.
+- **[Django Girls Tutorial](http://tutorial.djangogirls.org/en/)** - Aimed at a completely beginner to coding, this will help you get Django up and running and explain a few core programming concepts along the way.
 
 ___
 
