@@ -22,7 +22,7 @@ ___
 - **[Sass Tutorial]http://sass-lang.com/guide)** - Sass (a CSS pre-processor) introduction, usage and general concepts to get you started.
 - **[Introduction to Object Oriented CSS](https://www.smashingmagazine.com/2011/12/an-introduction-to-object-oriented-css-oocss/)** - Intro to OOCSS, what is it? Why should you use it? And how it can help improve code maintainability and website performance.
 - **[BEM 101](https://css-tricks.com/bem-101/)** - The Block, Element, Modifier methodology (commonly referred to as BEM) is a popular naming convention for classes in HTML and CSS. Developed by the team at Yandex.
-- **[CSS Plates](http://flukeout.github.io/) - Fun game to learn and practice CSS.
+- **[CSS Plates](http://flukeout.github.io/)** - Fun game to learn and practice CSS.
 
 ___
 
@@ -65,7 +65,7 @@ ___
 ## Python
 
 ### Misc
-- [An Introduction to Interactive Programming in Python](https://www.coursera.org/courses?languages=en&query=python) - Fun online course to learn python and make fun games at the same time.
+- **[An Introduction to Interactive Programming in Python](https://www.coursera.org/courses?languages=en&query=python)** - Fun online course to learn python and make fun games at the same time.
 
 ### Django
 - **[Official Django Docs: Writing your first Django app](https://docs.djangoproject.com/en/1.9/intro/tutorial01/)** - Install and setup Django from scratch and start creating your first app.
