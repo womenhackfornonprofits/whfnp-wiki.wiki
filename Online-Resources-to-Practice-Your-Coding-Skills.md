@@ -13,7 +13,7 @@ There are many resources to learn coding and specific programming languages. Thi
 - **[Exercism](http://exercism.io/)** - Download and solve practice problems in nearly 30 different languages, can receive feedback on submissions, for newbies and experienced programmers.
 - **[Odin free courses](http://www.theodinproject.com/courses)** - Step by step hands-on courses walking you through Web Development A-Z.
 - **[Learneroo](https://www.learneroo.com/)** - Learn and solve challenges in your browser for many languages
-- **[Courseraorg/](https://www.coursera.org/)** - Free online university style courses.
+- **[Coursera](https://www.coursera.org/)** - Free online university style courses.
 
 ___
 
