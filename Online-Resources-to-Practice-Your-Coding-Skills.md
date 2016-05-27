@@ -29,7 +29,7 @@ ___
 ___
 
 ## JavaScript
-[](https://www.smashingmagazine.com/learning-javascript-essentials-guidelines-tutorials/)
+**[Learning Javascript Essesntial Guidelines and Tutorials](https://www.smashingmagazine.com/learning-javascript-essentials-guidelines-tutorials/)**.
 ### Misc
 - **[W3 JS exercises](http://www.w3resource.com/javascript-exercises/)** - step by step exercises
 ### React
@@ -40,11 +40,11 @@ React was built to solve one problem: building large applications with data that
 - {fill me in}
 
 ### Meteor
-- ***[Learn Meteor.js From Scratch: Build a Polling App](https://scotch.io/tutorials/learn-meteor-js-from-scratch-build-a-polling-app)*** - Meteor.js is an open-source platform built on Node and MongoDB. It’s not just a framework, it’s more than that.
+- **[Learn Meteor.js From Scratch: Build a Polling App](https://scotch.io/tutorials/learn-meteor-js-from-scratch-build-a-polling-app)** - Meteor.js is an open-source platform built on Node and MongoDB. It’s not just a framework, it’s more than that.
 
 
 ### Frameworks
-- [Journey through the JavaScript MVC Jungle](https://www.smashingmagazine.com/2012/07/journey-through-the-javascript-mvc-jungle/) - what to consider when choosing a JavaScript framework.
+- **[Journey through the JavaScript MVC Jungle](https://www.smashingmagazine.com/2012/07/journey-through-the-javascript-mvc-jungle/)** - what to consider when choosing a JavaScript framework.
 
 #### Angular
 - {fill me in}
@@ -53,7 +53,7 @@ React was built to solve one problem: building large applications with data that
 - {fill me in}
 
 #### Ember
-- [Ember Tutorial](https://guides.emberjs.com/v2.5.0/om/)** - Ember.js Guides! This documentation will take you from total beginner to Ember expert.
+- **[Ember Tutorial](https://guides.emberjs.com/v2.5.0/om/)** - Ember.js Guides! This documentation will take you from total beginner to Ember expert.
 
 
 
