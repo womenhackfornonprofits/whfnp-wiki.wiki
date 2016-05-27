@@ -32,14 +32,18 @@ ___
 
 ### Misc
 - **[W3 JS exercises](http://www.w3resource.com/javascript-exercises/)** - step by step exercises
+### React
+- **[Getting Started With React](https://facebook.github.io/react/docs/getting-started.html)** - React is a JavaScript library for creating user interfaces. Many people choose to think of React as the V in MVC.
+React was built to solve one problem: building large applications with data that changes over time.
 
 ### Node.js (server-side)
 - {fill me in}
 
-### Frameworks
-- {fill me in}
+### Meteor
+- ***[Learn Meteor.js From Scratch: Build a Polling App](https://scotch.io/tutorials/learn-meteor-js-from-scratch-build-a-polling-app)*** - Meteor.js is an open-source platform built on Node and MongoDB. It’s not just a framework, it’s more than that.
 
-#### React
+
+### Frameworks
 - {fill me in}
 
 #### Angular
@@ -48,8 +52,10 @@ ___
 #### Backbone
 - {fill me in}
 
-#### Meteor
-- {fill me in}
+#### Ember
+- [Ember Tutotial](https://guides.emberjs.com/v2.5.0/om/)** - Ember.js Guides! This documentation will take you from total beginner to Ember expert.
+
+
 
 ___
 
