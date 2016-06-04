@@ -29,12 +29,14 @@ ___
 ___
 
 ## JavaScript
-**[Learning Javascript Essesntial Guidelines and Tutorials](https://www.smashingmagazine.com/learning-javascript-essentials-guidelines-tutorials/)**.
+**[Learning Javascript Essential Guidelines and Tutorials](https://www.smashingmagazine.com/learning-javascript-essentials-guidelines-tutorials/)**.
 ### Misc
 - **[W3 JS exercises](http://www.w3resource.com/javascript-exercises/)** - step by step exercises
 ### React
 - **[Getting Started With React](https://facebook.github.io/react/docs/getting-started.html)** - React is a JavaScript library for creating user interfaces. Many people choose to think of React as the V in MVC.
 React was built to solve one problem: building large applications with data that changes over time.
+
+- **[Getting Started With Redux](https://egghead.io/courses/getting-started-with-redux)** - Managing state in an application is critical, and is often done haphazardly. Redux provides a state container for JavaScript applications that will help your applications behave consistently.
 
 ### Node.js (server-side)
 - {fill me in}
