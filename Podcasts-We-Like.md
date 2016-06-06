@@ -8,7 +8,8 @@ Some good podcasts, tech and miscellaneous, collated (and given by!) some WHFNP 
 - [GeekGirl Meets](https://soundcloud.com/geekgirl-meetup-uk) - Podcasts by GeekGirlMeetup
 - [CodeNewbie](http://www.codenewbie.org/podcast) - Interesting interviews with experienced and new developers alike
 - [Developer Tea](http://spec.fm/podcasts/developer-tea) - Dev podcasts designed to fit into your tea break
-- [Software Engineering Daily](http://softwareengineeringdaily.com/) - software engineering
+- [Software Engineering Daily](http://softwareengineeringdaily.com/) - Interesting insights and discussion around software engineering concepts
+- [BoagWorld](https://boagworld.com/show) - Content for designers, developers and website owners - funny and "quintessentially British"
 
 # Misc
 - [A Large G&T](http://tanyapowell.co.uk/large-gt/) - WHFNP's very own Tanya & Gillian, all things about Black British Culture
