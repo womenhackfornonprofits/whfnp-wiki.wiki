@@ -1,6 +1,9 @@
 | [Pimp My Cause](#pimp-my-cause)|[Jaspal's Voice](#jaspals-voice)| [Women Hack For Non-Profits Internal Projects](#women-hack-for-non-profits) |[London Cafes Django App](#london-cafes-django-app) |
 | :----------------------------: |:------------------------------:| :----------------------------------:| :----------------------------------:|
 
+| [EmpowerHack Projects](#empowerhack-projects)|[OCD Action](#ocd-action)| [Barrier Breakers](#barrier-breakers) |
+| :----------------------------: |:------------------------------:| :----------------------------------:| 
+
 # Pimp My Cause
 Pimp My Cause connects marketers, researchers, and innovators who wish to volunteer to good causes in need of innovative solutions. The organisation has successfully matchmade over 1,300 charities and volunteers since its inception in 2011.
 
@@ -67,5 +70,57 @@ More info can be found [here]()
 | :-----: |:------:| :---------:| :---------:|
 | JavaScript   |  Heroku  |  Grunt    |
 
+
+***
+
+
+# EmpowerHack Projects
+
+We're super excited to work together with [empowerhack.com](http://empowerhack.com) to accelerate their hackathon projects to the field, all of which assist to help refugee women, girls and children (and some, all victims of the migration crisis).
+
+Note that EmpowerHack are a separate organisation that we partner with, teams are mixed and some project due to sensitivity issues may not be open source. Speak more to team leads to find out more about each project. The updated list of active projects and help wanted are below.
+
+*Come say "Hi!" in the [#empowerhack](https://whfnp.slack.com/messages/empowerhack/) slack channel*
+
+[More Info](https://docs.google.com/document/d/1g45uZf45mrj59waO_1yCe-vPDcHFS3246Eng5gIIJFU/edit) |
+[EmpowerHack on GitHub](https://github.com/empowerhack) 
+
+#### Technology Stack
+
+Various
+
+***
+
+
+# OCD Action
+
+A collaborative, youth­led project aiming to make use of digital technology to provide mental health support to children & adolescents suffering with anxiety.
+
+*Come say "Hi!" in the [#ocd-action](https://whfnp.slack.com/messages/ocd-action/) slack channel*.
+
+[More info](https://drive.google.com/folderview?id=0Bw1aIZcuiBCXdUIzSFM1UFpTazg&usp=sharing) |
+[Pitch Video](https://www.youtube.com/watch?v=3DAE7oStEF4) | 
+[Visit the GitHub repo](https://github.com/womenhackfornonprofits/ocdaction) 
+
+#### Technology Stack
+
+TBC - mobile experience (ideally native) - need mobile devs, designers, project managers
+
+***
+
+
+# Barrier Breakers
+
+Prototype of an interactive gaming experience for 15-18 year old girls, incorporating Barrier Breakers’ soft skills development process (BBM®) within a fun, inspirational game environment in which girls are encouraged to discover and follow their own path in life, and where they can receive accreditation for the soft skills they develop during the game.
+
+*Come say "Hi!" in the [#barrierbreakers](https://whfnp.slack.com/messages/barrierbreakers/) slack channel*.
+
+[More info](https://hackpad.com/Breaking-Barriers-Kick-off-15th-June-HChFqZJiy0s) |
+[Pitch video](https://www.youtube.com/watch?v=IpHj5gj0OaI&list=PLxUyHPwBhzDQX00KMJGs4ir_4TfAbtAbc) |
+[Visit the GitHub repo](https://github.com/womenhackfornonprofits/barrierbreakers) 
+
+#### Technology Stack
+
+TBC - currently in conceptual stages. Need UX, designers, project managers
 
 ***
