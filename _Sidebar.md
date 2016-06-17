@@ -20,3 +20,5 @@
 ___
 
 *Pages are editable by all members in the [womenhackfornonprofits](https://github.com/womenhackfornonprofits) GitHub organisation. If you're a member of WHFNP but not yet signed up to GitHub, please [create an account](https://help.github.com/articles/signing-up-for-a-new-github-account/) and give @krissy, @lili or @tanya your GitHub username via Slack.*
+
+*If you're not yet signed up to the WHFNP Slack account, please fill in this short [community onboarding form](www.womenhackfornonprofits.com/volunteer-contact.html) and you'll be sent an invite promptly.
