@@ -115,7 +115,7 @@ Prototype of an interactive gaming experience for 15-18 year old girls, incorpor
 
 *Come say "Hi!" in the [#barrierbreakers](https://whfnp.slack.com/messages/barrierbreakers/) slack channel*.
 
-[More info](https://hackpad.com/Breaking-Barriers-Kick-off-15th-June-HChFqZJiy0s) |
+[More info](http://bit.ly/261hbpr) |
 [Pitch video](https://www.youtube.com/watch?v=IpHj5gj0OaI&list=PLxUyHPwBhzDQX00KMJGs4ir_4TfAbtAbc) |
 [Visit the GitHub repo](https://github.com/womenhackfornonprofits/barrierbreakers) 
 
