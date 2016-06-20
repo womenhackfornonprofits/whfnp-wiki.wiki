@@ -19,7 +19,7 @@ ___
 
 ## HTML & CSS
 - **[From 0 to Front End Hero[Part 1]](https://medium.freecodecamp.com/from-zero-to-front-end-hero-part-1-7d4f7f0bff02)** - getting started with HTML & CSS and a great intro to some core concepts of web development.
-- **[From 0 to Front End Hero[Part 2]](https://medium.freecodecamp.com/from-zero-to-front-end-hero-part-2-adfa4824da9b#.gbz0n6lek)
+- **[From 0 to Front End Hero[Part 2]](https://medium.freecodecamp.com/from-zero-to-front-end-hero-part-2-adfa4824da9b#.gbz0n6lek)**
 - **[Sass Tutorial](http://sass-lang.com/guide)** - Sass (a CSS pre-processor) introduction, usage and general concepts to get you started.
 - **[Introduction to Object Oriented CSS](https://www.smashingmagazine.com/2011/12/an-introduction-to-object-oriented-css-oocss/)** - Intro to OOCSS, what is it? Why should you use it? And how it can help improve code maintainability and website performance.
 - **[BEM 101](https://css-tricks.com/bem-101/)** - The Block, Element, Modifier methodology (commonly referred to as BEM) is a popular naming convention for classes in HTML and CSS. Developed by the team at Yandex.
