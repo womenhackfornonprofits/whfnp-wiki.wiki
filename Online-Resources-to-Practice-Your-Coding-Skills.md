@@ -76,6 +76,7 @@ ___
 ___
 
 ## Python
+- **[Python Koans](https://github.com/gregmalcolm/python_koans)** - Fun online course to learn python and make fun games at the same time.
 
 ### Misc
 - **[An Introduction to Interactive Programming in Python](https://www.coursera.org/courses?languages=en&query=python)** - Fun online course to learn python and make fun games at the same time.
@@ -87,7 +88,8 @@ ___
 ___
 
 ## Java
-- {fill me in}
+- **[Free java course on Udemy](https://www.udemy.com/java-tutorial/)** - no prior knowledge is required to take this course. 
+- **[Java 101](http://www.javaworld.com/blog/java-101/)** - A beginner's library for learning about essential Java programming concepts, syntax, APIs, and packages.
 
 ___
 
