@@ -14,7 +14,7 @@ There are many resources to learn coding and specific programming languages. Thi
 - **[Odin free courses](http://www.theodinproject.com/courses)** - Step by step hands-on courses walking you through Web Development A-Z.
 - **[Learneroo](https://www.learneroo.com/)** - Learn and solve challenges in your browser for many languages
 - **[Coursera](https://www.coursera.org/)** - Free online university style courses.
-
+- **[Codewars](https://www.codewars.com)** - Learn through solving problems (Katas and Kumites) in different languages and of varying difficulty and complexity. You can also achieve points with each problem you solve to rank up!
 ___
 
 ## HTML & CSS
@@ -51,7 +51,7 @@ React was built to solve one problem: building large applications with data that
 - **[Journey through the JavaScript MVC Jungle](https://www.smashingmagazine.com/2012/07/journey-through-the-javascript-mvc-jungle/)** - what to consider when choosing a JavaScript framework.
 
 #### Angular
-- {fill me in}
+- **[A better way to learn Angular JS](https://thinkster.io/a-better-way-to-learn-angularjs)** - course to guide you through each of the key Angular concept.
 
 #### Backbone
 - {fill me in}
