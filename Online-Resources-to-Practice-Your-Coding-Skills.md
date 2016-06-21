@@ -67,6 +67,7 @@ ___
 
 ### Misc
 - **[Ruby Koans](http://rubykoans.com/)** - Small exercises covering the core concepts of the Ruby language
+- **[Learn Ruby the Hard Way](http://learnrubythehardway.org/book/)** - learn the fundamentals with practical exercises
 
 ### Rails
 - **[Rails Tutorial](https://www.railstutorial.org/book)** - Learn and build a real-world Rails app from scratch
