@@ -16,6 +16,7 @@ There are many resources to learn coding and specific programming languages. Thi
 - **[Coursera](https://www.coursera.org/)** - Free online university style courses.
 - **[Codewars](https://www.codewars.com)** - Learn through solving problems (Katas and Kumites) in different languages and of varying difficulty and complexity. You can also achieve points with each problem you solve to rank up!
 ___
+- **[50 Free Books for Web Designers & Developers](https://speckyboy.com/2015/01/12/free-web-design-ebooks-2014/)** - Links for useful resources on HTML, CSS, JavaScript, as well as Git, UX, Design and Wireframe.
 
 ## HTML & CSS
 - **[From 0 to Front End Hero [Part 1]](https://medium.freecodecamp.com/from-zero-to-front-end-hero-part-1-7d4f7f0bff02)** - getting started with HTML & CSS and a great intro to some core concepts of web development.
