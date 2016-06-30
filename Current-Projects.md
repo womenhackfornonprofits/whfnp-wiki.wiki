@@ -7,13 +7,13 @@
 # Pimp My Cause
 Pimp My Cause connects marketers, researchers, and innovators who wish to volunteer to good causes in need of innovative solutions. The organisation has successfully matchmade over 1,300 charities and volunteers since its inception in 2011.
 
-WHFNP volunteers are tackling a website rebuild project for this charity to modernise the technology stack and improve the site's user experience. Using PHP, Heroku, and Amazon Web Services, the end goal is to leave Pimp My Cause with a slick new website that is robust, sustainable, and capable of supporting the growth in its membership expected over the next few years.
+WHFNP volunteers are tackling a website rebuild project for this charity to modernise the technology stack and improve the site's user experience. Using Python, Django and Heroku the end goal is to leave Pimp My Cause with a slick new website that is robust, sustainable, and capable of supporting the growth in its membership expected over the next few years.
 
 
 #### Technology Stack
-|   HTML  |   CSS  | JavaScript |
+|   HTML  |   Sass  | JavaScript |
 | :-----: |:------:| :---------:|
-| MongoDB | Heroku |    AWS     |
+| Django | Python |    Heroku     |
 
 [Visit the repo](https://github.com/womenhackfornonprofits/pimpmycause-rebuild)
 
