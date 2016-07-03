@@ -1,8 +1,8 @@
 | [Pimp My Cause](#pimp-my-cause)|[Jaspal's Voice](#jaspals-voice)| [Women Hack For Non-Profits Internal Projects](#women-hack-for-non-profits) |[London Cafes Django App](#london-cafes-django-app) |
 | :----------------------------: |:------------------------------:| :----------------------------------:| :----------------------------------:|
 
-| [EmpowerHack Projects](#empowerhack-projects)|[OCD Action](#ocd-action)| [Barrier Breakers](#barrier-breakers) |
-| :----------------------------: |:------------------------------:| :----------------------------------:| 
+| [EmpowerHack Projects](#empowerhack-projects)|[OCD Action](#ocd-action)| [Barrier Breakers](#barrier-breakers)|[Ataxia and Me](#ataxia-and-me) | [Together in the UK](#together-in-the-uk) |
+| :----------------------------: |:------------------------------:| :----------------------------------:| :----------------------------------:| :----------------------------------:| 
 
 # Pimp My Cause
 Pimp My Cause connects marketers, researchers, and innovators who wish to volunteer to good causes in need of innovative solutions. The organisation has successfully matchmade over 1,300 charities and volunteers since its inception in 2011.
