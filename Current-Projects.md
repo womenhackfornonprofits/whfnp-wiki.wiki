@@ -130,9 +130,11 @@ TBC - currently in conceptual stages. Need UX, designers, project managers
 *Info coming soon!*
 
 *Come say "Hi!" in the [#ataxia-and-me](https://whfnp.slack.com/messages/ataxia-and-me/) slack channel*.
+***
 
 
 # Together in the UK
 *Info coming soon!*
 
 *Come say "Hi!" in the [#together-in-the-uk](https://whfnp.slack.com/messages/together-in-the-uk/) slack channel*.
+***
