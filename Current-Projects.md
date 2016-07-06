@@ -9,7 +9,7 @@ Pimp My Cause connects marketers, researchers, and innovators who wish to volunt
 
 WHFNP volunteers are tackling a website rebuild project for this charity to modernise the technology stack and improve the site's user experience. Using Python, Django and Heroku the end goal is to leave Pimp My Cause with a slick new website that is robust, sustainable, and capable of supporting the growth in its membership expected over the next few years.
 
-*Come say "Hi!" in the [#pimp-my-cause](https://whfnp.slack.com/messages/pimp-my-cause/) slack channel*.
+*Come say "Hi!" in the [#pimp-my-cause-rebuild](https://whfnp.slack.com/messages/pimp-my-cause-rebuild/) slack channel*.
 
 #### Technology Stack
 |   HTML  |   Sass  | JavaScript |
