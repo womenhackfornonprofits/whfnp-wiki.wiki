@@ -126,16 +126,15 @@ TBC - currently in conceptual stages. Need UX, designers, project managers
 
 ***
 
-# Ataxia and Me
+# TGIUK - Together in the UK
 
-*Info coming soon!*
-
-*Come say "Hi!" in the [#ataxia-and-me](https://whfnp.slack.com/messages/ataxia-and-me/) slack channel*.
-***
-
-
-# Together in the UK
-*Info coming soon!*
+Project is to help TGIUK with design of a professional site that will clearly show their purpose, be inviting, create momentum.
+[More Info}(https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXbDYzQVc2VmtFZ00)
 
 *Come say "Hi!" in the [#together-in-the-uk](https://whfnp.slack.com/messages/together-in-the-uk/) slack channel*.
+
+#### Technology Stack
+|   HTML  |   Css  | Wordpress |
+| :-----: |:------:| :---------:| 
+
 ***
