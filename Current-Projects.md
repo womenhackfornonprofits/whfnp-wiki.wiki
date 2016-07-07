@@ -135,7 +135,7 @@ Project is to help TGIUK with design of a professional site that will clearly sh
 [More Info](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXbDYzQVc2VmtFZ00)
 
 #### Technology Stack
-|   HTML  |   Css  | Wordpress |
+|   Wordpress  |   CSS  | HTML |
 | :-----: |:------:| :---------:| 
 
 ***
