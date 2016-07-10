@@ -10,13 +10,13 @@ Pimp My Cause connects marketers, researchers, and innovators who wish to volunt
 WHFNP volunteers are tackling a website rebuild project for this charity to modernise the technology stack and improve the site's user experience. Using Python, Django and Heroku the end goal is to leave Pimp My Cause with a slick new website that is robust, sustainable, and capable of supporting the growth in its membership expected over the next few years.
 
 *Come say "Hi!" in the [#pimp-my-cause-rebuild](https://whfnp.slack.com/messages/pimp-my-cause-rebuild/) slack channel*.
+[Visit the GitHub repo](https://github.com/womenhackfornonprofits/pimpmycause-rebuild)
 
 #### Technology Stack
 |   HTML  |   Sass  | JavaScript |
 | :-----: |:------:| :---------:|
 | Django | Python |    Heroku     |
 
-[Visit the repo](https://github.com/womenhackfornonprofits/pimpmycause-rebuild)
 
 ***
 
@@ -25,7 +25,7 @@ Susan Graham was inspired to create Jaspal's Voice after her sister contracted M
 
 Volunteers built the first version of the Jaspal's Voice website in a few short weeks, using Java, the Play framework, and Amazon Web Services. The team​ has also been hard at work on an Android app (soon to be launched) that will provide an easy means of communication and education for people afflicted with or interested in learning more about the disease.
 
-[Visit the website repo](#) | [Visit the android app repo](https://github.com/anikiki/JaspalsVoice)
+[Visit the GitHub repo](#) | [Visit the android app repo](https://github.com/anikiki/JaspalsVoice)
 
 #### Technology Stack
 |   HTML  |   CSS  | JavaScript |   Sketch   |
@@ -64,7 +64,7 @@ More info can be found [here]()
 
 *Come say "Hi!" in the [#london-cafes-project](https://whfnp.slack.com/messages/london-cafes-project/) slack channel*.
 
-[Visit the website repo](https://github.com/womenhackfornonprofits/london-cafes-django) 
+[Visit the GitHub repo](https://github.com/womenhackfornonprofits/london-cafes-django) 
 
 #### Technology Stack
 |   HTML  |   Sass  | Python | Django |
@@ -133,9 +133,11 @@ Project is to help TGIUK with design of a professional site that will clearly sh
 *Come say "Hi!" in the [#together-in-the-uk](https://whfnp.slack.com/messages/together-in-the-uk/) slack channel*.
 
 [More Info](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXbDYzQVc2VmtFZ00)
+[Visit the GitHub repo](https://github.com/womenhackfornonprofits/together-in-the-uk) 
 
 #### Technology Stack
 |   Wordpress  |   CSS  | HTML |
 | :-----: |:------:| :---------:| 
+
 
 ***
