@@ -1,1 +1,1 @@
-[Website](http://www.womenhackfornonprofits.com/) | [Twitter](#) | [Facebook](https://www.facebook.com/whfnp) | [Blog](http://blog.womenhackfornonprofits.com/)| [Meetup](http://www.meetup.com/Women-Hack-For-Non-Profits/)
+[Website](http://www.womenhackfornonprofits.com/) | [Twitter](#) | [Facebook](https://www.facebook.com/whfnp) | [Blog](http://blog.womenhackfornonprofits.com/)| [Meetup](http://www.meetup.com/Women-Hack-For-Non-Profits/) | [Code of Conduct](Code-of-Conduct)
