@@ -15,3 +15,7 @@ Would you like to partner with us? We are always looking for meetup spaces and i
 ## Non-Profits
 
 Do you have a project that we could help you with? [Submit your contact details](http://www.womenhackfornonprofits.com/non-profits-contact.html) and share your story/project details and we will be in touch.
+
+## Code of Conduct
+
+Please have a read of our [Code of Conduct](Code-of-conduct) that applies to meetups, project collaboration and the Slack group.
