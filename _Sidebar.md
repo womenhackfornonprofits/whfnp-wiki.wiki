@@ -1,6 +1,7 @@
 **Welcome WomenHackers!**
 - [Home](https://github.com/womenhackfornonprofits/whfnp-wiki/wiki)
 - [Meet Our Volunteers](Meet-Our-Volunteers)
+- [Code of Conduct](Code-of-Conduct)
 
 **Member Guides / FAQ**
 - [Project Delivery Guidelines](Project-Delivery-Guidelines-(Pitch-to-Retrospective))
