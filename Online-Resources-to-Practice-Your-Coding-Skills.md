@@ -2,12 +2,14 @@
 
 There are many resources to learn coding and specific programming languages. This is a resource that lists places you can get your hands dirty and practice as you go. Please feel free to update this with any new finds (exercises, tutorials, etc)!
 
-| [General](#general) | [HTML & CSS](#html--css) | [JavaScript](#javascript) |
-| :-: | :-: | :-: | :-: |
+| [Intro to the Web](#web)[General](#general) | [HTML & CSS](#html--css) | [JavaScript](#javascript) |
+| :-: | :-: | :-: | :-: | :-: |
 
 | [Ruby](#ruby) | [Python](#python) | [Java](#java) | [PHP](#php) | [Shell scripting](#shell-scripting) |
 | :-: | :-: | :-: | :-: | :-: |
 
+## Intro to the Web
+- [/Getting_started_with_the_web](https://developer.mozilla.org/en-US/Learn/Getting_started_with_the_web/How_the_Web_works)
 ## General
 - **[Codecademy](http://www.codecademy.com)** - Interactive coding lessons in many languages.
 - **[Exercism](http://exercism.io/)** - Download and solve practice problems in nearly 30 different languages, can receive feedback on submissions, for newbies and experienced programmers.
