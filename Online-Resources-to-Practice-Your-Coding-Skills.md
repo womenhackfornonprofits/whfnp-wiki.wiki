@@ -9,7 +9,7 @@ There are many resources to learn coding and specific programming languages. Thi
 | :-: | :-: | :-: | :-: | :-: |
 
 ## Intro to the Web
-- [Getting_started_with_the_web](https://developer.mozilla.org/en-US/Learn/Getting_started_with_the_web/How_the_Web_works)
+- [Getting started with the web](https://developer.mozilla.org/en-US/Learn/Getting_started_with_the_web/How_the_Web_works)
 
 
 ## General
