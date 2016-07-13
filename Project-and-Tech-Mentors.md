@@ -1,4 +1,4 @@
-# Mentors and Project Leads
+# Project and Tech Mentors
 
 WHFNP volunteers range in experience from people just learning to code to those with years of industry experience. We are constantly on the lookout for mid-weight to senior volunteers to offer not just their tech skills but their ability to support, encourage and advise others, and to help steer architectural decisions for our non-profit projects. 
 
