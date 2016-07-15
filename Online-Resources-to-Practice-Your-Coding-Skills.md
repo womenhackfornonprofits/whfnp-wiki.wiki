@@ -82,6 +82,7 @@ ___
 
 ## Python
 - **[Python Koans](https://github.com/gregmalcolm/python_koans)** - Fun online course to learn python and make fun games at the same time.
+- **[Introduction to interactive programming in Python](https://www.coursera.org/learn/interactive-python-1)** - Similar to above, interactive games while learning python!
 
 ### Misc
 - **[An Introduction to Interactive Programming in Python](https://www.coursera.org/courses?languages=en&query=python)** - Fun online course to learn python and make fun games at the same time.
