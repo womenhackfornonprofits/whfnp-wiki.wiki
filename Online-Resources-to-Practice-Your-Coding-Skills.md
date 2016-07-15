@@ -46,7 +46,7 @@ React was built to solve one problem: building large applications with data that
 - **[Getting Started With Redux](https://egghead.io/courses/getting-started-with-redux)** - Managing state in an application is critical, and is often done haphazardly. Redux provides a state container for JavaScript applications that will help your applications behave consistently.
 
 ### Node.js (server-side)
-- {fill me in}
+- [Node Girls CMS Tutorial](https://github.com/node-girls/workshop-cms)
 
 ### Meteor
 - **[Learn Meteor.js From Scratch: Build a Polling App](https://scotch.io/tutorials/learn-meteor-js-from-scratch-build-a-polling-app)** - Meteor.js is an open-source platform built on Node and MongoDB. It’s not just a framework, it’s more than that.
