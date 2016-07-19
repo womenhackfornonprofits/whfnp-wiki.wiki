@@ -64,7 +64,7 @@ More info can be found [here]()
 
 *Come say "Hi!" in the [#we-meet-project](https://whfnp.slack.com/messages/we-meet-project/) slack channel*.
 
-[Visit the GitHub repo](https://github.com/womenhackfornonprofits/london-cafes-django) 
+[Visit the GitHub repo](https://github.com/womenhackfornonprofits/we-meet-django) 
 
 #### Technology Stack
 |   HTML  |   Sass  | Python | Django |
