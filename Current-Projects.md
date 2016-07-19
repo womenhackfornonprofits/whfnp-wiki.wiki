@@ -41,7 +41,7 @@ We recently completed an overhaul of our original website in line with our rebra
 We are currently working on powering it by a custom CMS and as a future phase, integrate it with an API that provides data surrounding our volunteers and non-profits.
 
 ### Client Side
-|   HTML  |   CSS  | 
+|   HTML  |   Sass | 
 | :-----: |:------:| 
 
 ### CMS API
