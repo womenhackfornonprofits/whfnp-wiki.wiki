@@ -1,4 +1,4 @@
-| [Pimp My Cause](#pimp-my-cause)|[Jaspal's Voice](#jaspals-voice)| [Women Hack For Non-Profits Internal Projects](#women-hack-for-non-profits) |[London Cafes Django App](#london-cafes-django-app) |
+| [Pimp My Cause](#pimp-my-cause)|[Jaspal's Voice](#jaspals-voice)| [Women Hack For Non-Profits Internal Projects](#women-hack-for-non-profits) |[We Meet Django App](#we-meet-django-app) |
 | :----------------------------: |:------------------------------:| :----------------------------------:| :----------------------------------:|
 
 | [EmpowerHack Projects](#empowerhack-projects)|[OCD Action](#ocd-action)| [Barrier Breakers](#barrier-breakers) | [Together in the UK](#together-in-the-uk) |
@@ -54,7 +54,7 @@ We are currently working on powering it by a custom CMS and as a future phase, i
 
 *** 
 
-# London Cafes Django App
+# We Meet Django App
 
 This is volunteer idea to create a web app that will display and allow searching of curated cafes places that are team friendly to go and spend some time hacking together on a project.
 
@@ -62,7 +62,7 @@ The user can come to the website and search bases on London postcode/locations t
 
 More info can be found [here]()
 
-*Come say "Hi!" in the [#london-cafes-project](https://whfnp.slack.com/messages/london-cafes-project/) slack channel*.
+*Come say "Hi!" in the [#we-meet-project](https://whfnp.slack.com/messages/we-meet-project/) slack channel*.
 
 [Visit the GitHub repo](https://github.com/womenhackfornonprofits/london-cafes-django) 
 
