@@ -2,8 +2,8 @@
 
 There are many resources to learn coding and specific programming languages. This is a resource that lists places you can get your hands dirty and practice as you go. Please feel free to update this with any new finds (exercises, tutorials, etc)!
 
-| [Intro to the Web](#intro-to-the-web)|[General](#general) | [HTML & CSS](#html--css) | [JavaScript](#javascript) |
-| :-: | :-: | :-: | :-: | :-: |
+| [Intro to the Web](#intro-to-the-web)|[General](#general) | [HTML & CSS](#html--css) | [JavaScript](#javascript) |[Command Line](#command-line) |
+| :-: | :-: | :-: | :-: | :-: |:-: |
 
 | [Ruby](#ruby) | [Python](#python) | [Java](#java) | [PHP](#php) | [Shell scripting](#shell-scripting) |
 | :-: | :-: | :-: | :-: | :-: |
@@ -30,6 +30,7 @@ ___
 - **[CSS Plates](http://flukeout.github.io/)** - Fun game to learn and practice CSS.
 - **[MDN CSS Tutorials and Articles](https://developer.mozilla.org/en-US/docs/Web/CSS)** - great collection of all things CSS and general best practices.
 - **[Google Web Fundamentals](https://developers.google.com/web/fundamentals/getting-started/?hl=en)** - intro to a little bit of everything you need to know to make good web apps.
+- **[Flexbox Fundamentals Videos](http://flexbox.io/) - intro to Flexbox in 13 videos. 
 
 ___
 
@@ -65,7 +66,9 @@ React was built to solve one problem: building large applications with data that
 - **[Ember Tutorial](https://guides.emberjs.com/v2.5.0/om/)** - Ember.js Guides! This documentation will take you from total beginner to Ember expert.
 
 
+## Command Line
 
+- **[Command Line Video Course](http://commandlinepoweruser.com/)** - 11 videos for web developers looking to improve their command line skills. They cover a workflow using some of the best modern tools that relate to using command line tools such as git, npm, gulp and so on.
 ___
 
 ## Ruby
