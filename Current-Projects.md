@@ -88,6 +88,7 @@ We would like help creating a new website that will be up by 16 September to hel
 • Branding
 • Digital marketing
 • Photographers
+
 More info can be found [here](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXdjNZdzhYakppbzQ)
 
 *Come say "Hi!" in the [#seo-london](https://whfnp.slack.com/messages/seo-london/) slack channel*.
@@ -102,6 +103,27 @@ More info can be found [here](https://drive.google.com/drive/u/0/folders/0Bw1aIZ
 
 ***
 
+# Erehwon
+
+Erehwon is an on-going project that explores the design and development of a prototype on-line collaborative platform as a tool for connecting people involved in socio-political interventions, building communities of interest, and enabling and empowering civic engagement in socio-political activities in public spaces. Initially conceived as a tool for mapping socio-political performative projects in Europe and beyond, it became an investigation on the design of cartography-based online tools that provide efficient and usable ways to share and exchange methods, values and practices, beyond spatial territories and physical borders.
+
+The project was created in Django and is looking for volunteers to help finish it off.
+
+Read more about in this [blog post](https://medium.com/@marizadima/creating-digital-tools-to-support-peoples-actions-in-the-digital-physical-public-space-the-ed7ec717028c#.ezdsgcahp)
+
+More info can be found [here](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXdjNZdzhYakppbzQ)
+
+*Come say "Hi!" in the [#erehwon](https://whfnp.slack.com/messages/erehwon/) slack channel*.
+
+[Visit the GitHub repo](https://github.com/marizoldi/Erehwon/) | [Pitch Slides](http://slides.com/marizadima/deck-1#/) | [Google Drive Folder](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXcURnWW5mR1RMT28)
+
+#### Technology Stack
+|   HTML  |   Sass  | Python | Django |
+| :-----: |:------:| :---------:| :---------:|
+| JavaScript   |  Heroku  |  Grunt    |
+
+
+***
 
 # EmpowerHack Projects
 
