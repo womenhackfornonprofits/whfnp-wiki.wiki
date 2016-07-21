@@ -1,8 +1,8 @@
-| [Pimp My Cause](#pimp-my-cause)|[Jaspal's Voice](#jaspals-voice)| [Women Hack For Non-Profits Internal Projects](#women-hack-for-non-profits) |[We Meet Django App](#we-meet-django-app) |
-| :----------------------------: |:------------------------------:| :----------------------------------:| :----------------------------------:|
+| [Pimp My Cause](#pimp-my-cause)|[Jaspal's Voice](#jaspals-voice)| [Women Hack For Non-Profits Internal Projects](#women-hack-for-non-profits) |[SEO London](#seo-london) |[Erehwon Django App](#erehwon) |
+| :----------------------------: |:------------------------------:| :----------------------------------:| :----------------------------------:|  :----------------------------------:|
 
-| [EmpowerHack Projects](#empowerhack-projects)|[OCD Action](#ocd-action)| [Barrier Breakers](#barrier-breakers) | [Together in the UK](#together-in-the-uk) |
-| :----------------------------: |:------------------------------:| :----------------------------------:| :----------------------------------:|
+| [EmpowerHack Projects](#empowerhack-projects)|[OCD Action](#ocd-action)| [Barrier Breakers](#barrier-breakers) | [Together in the UK](#together-in-the-uk) |[We Meet Django App](#we-meet-django-app) |
+| :----------------------------: |:------------------------------:| :----------------------------------:| :----------------------------------:|  :----------------------------------:|
 
 # Pimp My Cause
 Pimp My Cause connects marketers, researchers, and innovators who wish to volunteer to good causes in need of innovative solutions. The organisation has successfully matchmade over 1,300 charities and volunteers since its inception in 2011.
@@ -60,7 +60,7 @@ This is volunteer idea to create a web app that will display and allow searching
 
 The user can come to the website and search bases on London postcode/locations to find a curated list of cafes matching that criteria. The cafes should be shown on a map as well. Each cafe will be handpicked and “features” ranked like wifi signal, how great is the coffee/food and space etc.
 
-More info can be found [here]()
+More info can be found [here](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXejBTekNLT09RZmM)
 
 *Come say "Hi!" in the [#we-meet-project](https://whfnp.slack.com/messages/we-meet-project/) slack channel*.
 
@@ -70,6 +70,34 @@ More info can be found [here]()
 |   HTML  |   Sass  | Python | Django |
 | :-----: |:------:| :---------:| :---------:|
 | JavaScript   |  Heroku  |  Grunt    |
+
+*** 
+
+# SEO London
+
+Sponsors for Educational Opportunity (‘SEO’) London supports talented students from BME or underprivileged backgrounds to succeed in leading professional industries through our alumni-driven model of training, coaching, mentoring and networking support.
+
+
+In 2015 the SEO Careers Programme helped over 900 university students gain internships and graduate roles with our 60+ partner firms in the investment banking, consulting, creatives, corporates and engineering industries.  The SEO Scholars Programme provided 750 gifted secondary school students from low income families with a range of support services to improve their academic attainment and progression to university and careers.  The SEO Connect platform provides SEO Careers alumni with job opportunities as they progress their careers. 
+
+
+We would like help creating a new website that will be up by 16 September to help with university student signups. We have some developers on board, but we are looking for a project manager and help in the following areas:
+
+• Wireframes
+• UX
+• Branding
+• Digital marketing
+• Photographers
+More info can be found [here](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXdjNZdzhYakppbzQ)
+
+*Come say "Hi!" in the [#seo-london](https://whfnp.slack.com/messages/seo-london/) slack channel*.
+
+[Visit the GitHub repo](https://github.com/womenhackfornonprofits/seo-london) 
+
+#### Technology Stack
+|   HTML  |   Sass  |
+| :-----: |:------:|
+|   |
 
 
 ***
