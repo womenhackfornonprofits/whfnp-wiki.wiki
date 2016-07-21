@@ -131,8 +131,11 @@ We're super excited to work together with [empowerhack.com](http://empowerhack.c
 
 Note that EmpowerHack are a separate organisation that we partner with, teams are mixed and some project due to sensitivity issues may not be open source. Speak more to team leads to find out more about each project. The updated list of active projects and help wanted are below.
 
-*Come say "Hi!" in the [#empowerhack](https://whfnp.slack.com/messages/empowerhack/) slack channel*
+*Fill in the EmpowerHack volunteer form at [volunteer.empowerhack.com](http://volunteer.empowerhack.com)*
 
+*Come say "Hi!" in WHFNP's own [#empowerhack](https://whfnp.slack.com/messages/empowerhack/) slack channel*
+
+[WHFNP Latest Pitch Slides (HaBaby, VocApp, Hub)](https://docs.google.com/presentation/d/1Qc3OTbZYdvcmSbv3k7PSqrNpQyh6f02_iIfmEHJH2gc/edit?usp=sharing) | 
 [More Info](https://docs.google.com/document/d/1g45uZf45mrj59waO_1yCe-vPDcHFS3246Eng5gIIJFU/edit) |
 [EmpowerHack on GitHub](https://github.com/empowerhack) 
 
