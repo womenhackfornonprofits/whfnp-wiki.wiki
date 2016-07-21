@@ -37,6 +37,7 @@ ___
 ## JavaScript
 - **[Learning Javascript Essential Guidelines and Tutorials](https://www.smashingmagazine.com/learning-javascript-essentials-guidelines-tutorials/)**.
 - **[From 0 to Front End Hero [Part 2]](https://medium.freecodecamp.com/from-zero-to-front-end-hero-part-2-adfa4824da9b#.gbz0n6lek)**
+- **[ES6 Tutorials](https://github.com/ericdouglas/ES6-Learning)** - collection os ES6 tutorials and screencasts.
 
 ### Misc
 - **[W3 JS exercises](http://www.w3resource.com/javascript-exercises/)** - step by step exercises
