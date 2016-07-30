@@ -181,7 +181,7 @@ TBC - currently in conceptual stages. Need UX, designers, project managers
 
 # TGIUK - Together in the UK
 
-Project is to help TGIUK with design of a professional site that will clearly show their purpose, be inviting, create momentum.
+TGIUK is a space for people who have come from outside the UK to live and work here. A space where people can share their insights and stories and engage with others about their future. The organisation aims to help those new to the UK to settle in and become more familiar with the UK culture and customs. Project is to help TGIUK with design of a professional site that will clearly show their purpose, be inviting and create momentum.
 
 *Come say "Hi!" in the [#together-in-the-uk](https://whfnp.slack.com/messages/together-in-the-uk/) slack channel*.
 
