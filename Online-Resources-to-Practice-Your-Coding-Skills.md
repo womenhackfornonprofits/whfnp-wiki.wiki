@@ -30,7 +30,7 @@ ___
 - **[CSS Plates](http://flukeout.github.io/)** - Fun game to learn and practice CSS.
 - **[MDN CSS Tutorials and Articles](https://developer.mozilla.org/en-US/docs/Web/CSS)** - great collection of all things CSS and general best practices.
 - **[Google Web Fundamentals](https://developers.google.com/web/fundamentals/getting-started/?hl=en)** - intro to a little bit of everything you need to know to make good web apps.
-- **[Flexbox Fundamentals Videos](http://flexbox.io/) - intro to Flexbox in 13 videos. 
+- **[Flexbox Fundamentals Videos](http://flexbox.io/)** - intro to Flexbox in 13 videos. 
 
 ___
 
