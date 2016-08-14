@@ -21,7 +21,7 @@ We have defined the following two roles, [Project Mentor/Lead](#project-mentorle
 
 ## Technology Mentor
 
-* Midweight-senior with industry experience in a particular skill-set(s), e.g. Python, UX analysis, PM
+* Midweight-senior with industry experience in a particular skill-set(s), e.g. Python/Ruby/JS/all the things, UX analysis, PM, QA, etc
 * Available for scheduled 1:1 consultations or responsive to Slack messages + emails from other volunteers
 * Approximate weekly hours: 1-2 hrs
 
