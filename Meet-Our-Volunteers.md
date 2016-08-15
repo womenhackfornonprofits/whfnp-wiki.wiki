@@ -6,3 +6,11 @@
 
 ## Volunteers
 - [Emma Short](https://twitter.com/giverny7) - QA/Tester
+- [Bibiana](https://github.com/BibianaC) - Back End developer
+- [Ichi](https://github.com/Icicleta) - Back End
+- [Karen](https://github.com/neraks) - Front End
+- [Lucy](https://github.com/LucyMac) - Front-end
+- [Natalia](https://github.com/natalia-z) - Front End
+- [Nori] (https://github.com/denesnori) - Back End, Front End
+- [Raquel](https://github.com/raquel-ucl) - Back End, Front End
+- [Nuria](https://github.com/nuria-gs) - Learning
