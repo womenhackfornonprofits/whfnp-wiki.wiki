@@ -13,9 +13,9 @@ WHFNP volunteers are tackling a website rebuild project for this charity to mode
 [Visit the GitHub repo](https://github.com/womenhackfornonprofits/pimpmycause-rebuild)
 
 #### Technology Stack
-|   HTML  |   Sass  | JavaScript |
-| :-----: |:------:| :---------:|
-| Django | Python |    Heroku     |
+|   HTML  |   Sass  | JavaScript | Django | Python |    Heroku     |
+| :-----: |:-------:| :--------: |:-----: |:------:| :------------:|
+
 
 
 ***
