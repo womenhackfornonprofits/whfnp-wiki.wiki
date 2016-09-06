@@ -28,9 +28,9 @@ Volunteers built the first version of the Jaspal's Voice website in a few short 
 [Visit the GitHub repo](#) | [Visit the android app repo](https://github.com/anikiki/JaspalsVoice)
 
 #### Technology Stack
-|   HTML  |   CSS  | JavaScript |   Sketch   |
-| :-----: |:------:| :---------:| :---------:|
-|  Java   |  Play  |    AWS     |
+|   HTML  |   CSS  | JavaScript |   Sketch   |  Java   |  Play  |    AWS     |
+| :-----: |:------:| :---------:| :---------:| :-----: |:------:| :---------:|
+
 
 
 ***
@@ -67,9 +67,9 @@ More info can be found [here](https://drive.google.com/drive/u/0/folders/0Bw1aIZ
 [Visit the GitHub repo](https://github.com/womenhackfornonprofits/we-meet-django) 
 
 #### Technology Stack
-|   HTML  |   Sass  | Python | Django |
-| :-----: |:------:| :---------:| :---------:|
-| JavaScript   |  Heroku  |  Grunt    |
+|   HTML  |   Sass  | Python | Django | JavaScript|  Heroku  |  Grunt    |
+| :-----: |:------:| :------:| :-----:|:---------:|   :-----:|     :-----:|
+
 
 *** 
 
@@ -98,7 +98,6 @@ More info can be found [here](https://drive.google.com/drive/u/0/folders/0Bw1aIZ
 #### Technology Stack
 |   HTML  |   Sass  |
 | :-----: |:------:|
-|   |
 
 
 ***
@@ -118,9 +117,8 @@ More info can be found [here](https://drive.google.com/drive/u/0/folders/0Bw1aIZ
 [Visit the GitHub repo](https://github.com/marizoldi/Erehwon/) | [Pitch Slides](http://slides.com/marizadima/deck-1#/) | [Google Drive Folder](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXcURnWW5mR1RMT28)
 
 #### Technology Stack
-|   HTML  |   Sass  | Python | Django |
-| :-----: |:------:| :---------:| :---------:|
-| JavaScript   |  Heroku  |  Grunt    |
+|   HTML  |   Sass  | Python | Django | JavaScript   |  Heroku  |  Grunt    |
+| :-----: |:------:| :---------:| :---------:||:------:| :---------:| :---------:|
 
 
 ***
@@ -159,9 +157,8 @@ A collaborative, youth­led project aiming to make use of digital technology to 
 #### Technology Stack
 
 #### Technology Stack
-|   HTML  |   Sass  | Python | Django |
-| :-----: |:------:| :---------:| :---------:|
-| JavaScript   |  Heroku  |  Grunt    |
+|   HTML  |   Sass  | Python | Django | JavaScript   |  Heroku  |  Grunt    |
+| :-----: |:------:| :---------:| :---------:|:------:| :---------:| :---------:|
 
 
 ***
