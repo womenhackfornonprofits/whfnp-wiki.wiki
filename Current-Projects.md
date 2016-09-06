@@ -158,7 +158,11 @@ A collaborative, youth­led project aiming to make use of digital technology to 
 
 #### Technology Stack
 
-TBC - mobile experience (ideally native) - need mobile devs, designers, project managers
+#### Technology Stack
+|   HTML  |   Sass  | Python | Django |
+| :-----: |:------:| :---------:| :---------:|
+| JavaScript   |  Heroku  |  Grunt    |
+
 
 ***
 
