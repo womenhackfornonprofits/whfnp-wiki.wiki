@@ -9,7 +9,7 @@ Pimp My Cause connects marketers, researchers, and innovators who wish to volunt
 
 WHFNP volunteers are tackling a website rebuild project for this charity to modernise the technology stack and improve the site's user experience. Using Python, Django and Heroku the end goal is to leave Pimp My Cause with a slick new website that is robust, sustainable, and capable of supporting the growth in its membership expected over the next few years.
 
-*Come say "Hi!" in the [#pimp-my-cause-rebuild](https://whfnp.slack.com/messages/pimp-my-cause-rebuild/) slack channel*.
+📣 *Come say "Hi!" in the [#pimp-my-cause-rebuild](https://whfnp.slack.com/messages/pimp-my-cause-rebuild/) slack channel*.
 
 :octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/pimpmycause-rebuild)
 
@@ -26,7 +26,7 @@ Susan Graham was inspired to create Jaspal's Voice after her sister contracted M
 
 Volunteers built the first version of the Jaspal's Voice website in a few short weeks, using Java, the Play framework, and Amazon Web Services. The team​ has also been hard at work on an Android app (soon to be launched) that will provide an easy means of communication and education for people afflicted with or interested in learning more about the disease.
 
-[Visit the GitHub repo](#) | [Visit the android app repo](https://github.com/anikiki/JaspalsVoice)
+:octocat:[Visit the android app repo](https://github.com/anikiki/JaspalsVoice)
 
 #### Technology Stack
 |   HTML  |   CSS  | JavaScript |   Sketch   |  Java   |  Play  |    AWS     |
@@ -40,6 +40,10 @@ Volunteers built the first version of the Jaspal's Voice website in a few short 
 We recently completed an overhaul of our original website in line with our rebrand, using modern tools and standards to create an engaging and responsive user experience.
 
 We are currently working on powering it by a custom CMS and as a future phase, integrate it with an API that provides data surrounding our volunteers and non-profits.
+
+📣 *Come say "Hi!" in the [#whfnp-static-site](https://whfnp.slack.com/messages/whfnp-static-site/) slack channel*.
+
+:octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/whfnp) 
 
 ### Client Side
 |   HTML  |   Sass | 
@@ -63,9 +67,9 @@ The user can come to the website and search bases on London postcode/locations t
 
 More info can be found [here](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXejBTekNLT09RZmM)
 
-*Come say "Hi!" in the [#we-meet-project](https://whfnp.slack.com/messages/we-meet-project/) slack channel*.
+📣 *Come say "Hi!" in the [#we-meet-project](https://whfnp.slack.com/messages/we-meet-project/) slack channel*.
 
-[Visit the GitHub repo](https://github.com/womenhackfornonprofits/we-meet-django) 
+:octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/we-meet-django) 
 
 #### Technology Stack
 |   HTML  |   Sass  | Python | Django | JavaScript|  Heroku  |  Grunt    |
@@ -92,9 +96,9 @@ We would like help creating a new website that will be up by 16 September to hel
 
 More info can be found [here](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXdjNZdzhYakppbzQ)
 
-*Come say "Hi!" in the [#seo-london](https://whfnp.slack.com/messages/seo-london/) slack channel*.
+📣 *Come say "Hi!" in the [#seo-london](https://whfnp.slack.com/messages/seo-london/) slack channel*.
 
-[Visit the GitHub repo](https://github.com/womenhackfornonprofits/seo-london) 
+:octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/seo-london) 
 
 #### Technology Stack
 |   HTML  |   Sass  |
@@ -113,9 +117,11 @@ Read more about in this [blog post](https://medium.com/@marizadima/creating-digi
 
 More info can be found [here](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXdjNZdzhYakppbzQ)
 
-*Come say "Hi!" in the [#erehwon](https://whfnp.slack.com/messages/erehwon/) slack channel*.
+📣 *Come say "Hi!" in the [#erehwon](https://whfnp.slack.com/messages/erehwon/) slack channel*.
 
-[Visit the GitHub repo](https://github.com/marizoldi/Erehwon/) | [Pitch Slides](http://slides.com/marizadima/deck-1#/) | [Google Drive Folder](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXcURnWW5mR1RMT28)
+:octocat: [Visit the GitHub repo](https://github.com/marizoldi/Erehwon/)
+💻  [Pitch Slides](http://slides.com/marizadima/deck-1#/)
+📂  [Google Drive Folder](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXcURnWW5mR1RMT28)
 
 #### Technology Stack
 |   HTML  |   Sass  | Python | Django | JavaScript   |  Heroku  |  Grunt    |
@@ -132,11 +138,11 @@ Note that EmpowerHack are a separate organisation that we partner with, teams ar
 
 *Fill in the EmpowerHack volunteer form at [volunteer.empowerhack.com](http://volunteer.empowerhack.com)*
 
-*Come say "Hi!" in WHFNP's own [#empowerhack](https://whfnp.slack.com/messages/empowerhack/) slack channel*
+📢 *Come say "Hi!" in WHFNP's own [#empowerhack](https://whfnp.slack.com/messages/empowerhack/) slack channel*
 
-[WHFNP Latest Pitch Slides (HaBaby, VocApp, Hub)](https://docs.google.com/presentation/d/1Qc3OTbZYdvcmSbv3k7PSqrNpQyh6f02_iIfmEHJH2gc/edit?usp=sharing) | 
-[More Info](https://docs.google.com/document/d/1g45uZf45mrj59waO_1yCe-vPDcHFS3246Eng5gIIJFU/edit) |
-[EmpowerHack on GitHub](https://github.com/empowerhack) 
+💻 [WHFNP Latest Pitch Slides (HaBaby, VocApp, Hub)](https://docs.google.com/presentation/d/1Qc3OTbZYdvcmSbv3k7PSqrNpQyh6f02_iIfmEHJH2gc/edit?usp=sharing) | 
+📝 [More Info](https://docs.google.com/document/d/1g45uZf45mrj59waO_1yCe-vPDcHFS3246Eng5gIIJFU/edit) |
+:octocat: [EmpowerHack on GitHub](https://github.com/empowerhack) 
 
 #### Technology Stack
 
@@ -149,11 +155,11 @@ Various
 
 A collaborative, youth­led project aiming to make use of digital technology to provide mental health support to children & adolescents suffering with anxiety.
 
-*Come say "Hi!" in the [#ocd-action](https://whfnp.slack.com/messages/ocd-action/) slack channel*.
+📢 *Come say "Hi!" in the [#ocd-action](https://whfnp.slack.com/messages/ocd-action/) slack channel*.
 
-[More info](https://drive.google.com/folderview?id=0Bw1aIZcuiBCXdUIzSFM1UFpTazg&usp=sharing) |
-[Pitch Video](https://www.youtube.com/watch?v=3DAE7oStEF4) | 
-[Visit the GitHub repo](https://github.com/womenhackfornonprofits/ocdaction) 
+📝 [More info](https://drive.google.com/folderview?id=0Bw1aIZcuiBCXdUIzSFM1UFpTazg&usp=sharing) |
+💻 [Pitch Video](https://www.youtube.com/watch?v=3DAE7oStEF4) | 
+:octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/ocdaction) 
 
 #### Technology Stack
 
@@ -169,11 +175,11 @@ A collaborative, youth­led project aiming to make use of digital technology to 
 
 Prototype of an interactive gaming experience for 15-18 year old girls, incorporating Barrier Breakers’ soft skills development process (BBM®) within a fun, inspirational game environment in which girls are encouraged to discover and follow their own path in life, and where they can receive accreditation for the soft skills they develop during the game.
 
-*Come say "Hi!" in the [#barrierbreakers](https://whfnp.slack.com/messages/barrierbreakers/) slack channel*.
+📢 *Come say "Hi!" in the [#barrierbreakers](https://whfnp.slack.com/messages/barrierbreakers/) slack channel*.
 
-[More info](http://bit.ly/261hbpr) |
-[Pitch video](https://www.youtube.com/watch?v=IpHj5gj0OaI&list=PLxUyHPwBhzDQX00KMJGs4ir_4TfAbtAbc) |
-[Visit the GitHub repo](https://github.com/womenhackfornonprofits/barrierbreakers) 
+📝 [More info](http://bit.ly/261hbpr) |
+💻 [Pitch video](https://www.youtube.com/watch?v=IpHj5gj0OaI&list=PLxUyHPwBhzDQX00KMJGs4ir_4TfAbtAbc) |
+:octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/barrierbreakers) 
 
 #### Technology Stack
 
@@ -185,10 +191,10 @@ TBC - currently in conceptual stages. Need UX, designers, project managers
 
 TGIUK is a space for people who have come from outside the UK to live and work here. A space where people can share their insights and stories and engage with others about their future. The organisation aims to help those new to the UK to settle in and become more familiar with the UK culture and customs. Project is to help TGIUK with design of a professional site that will clearly show their purpose, be inviting and create momentum.
 
-*Come say "Hi!" in the [#together-in-the-uk](https://whfnp.slack.com/messages/together-in-the-uk/) slack channel*.
+📢 *Come say "Hi!" in the [#together-in-the-uk](https://whfnp.slack.com/messages/together-in-the-uk/) slack channel*.
 
-[More Info](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXbDYzQVc2VmtFZ00)
-[Visit the GitHub repo](https://github.com/womenhackfornonprofits/together-in-the-uk) 
+📝 [More Info](https://drive.google.com/drive/u/0/folders/0Bw1aIZcuiBCXbDYzQVc2VmtFZ00)
+:octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/together-in-the-uk) 
 
 #### Technology Stack
 |   Wordpress  |   CSS  | HTML |
