@@ -118,7 +118,7 @@ More info can be found [here](https://drive.google.com/drive/u/0/folders/0Bw1aIZ
 
 #### Technology Stack
 |   HTML  |   Sass  | Python | Django | JavaScript   |  Heroku  |  Grunt    |
-| :-----: |:------:| :---------:| :---------:||:------:| :---------:| :---------:|
+| :-----: |:------:| :---------:| :---------:|:------:| :---------:| :---------:|
 
 
 ***
