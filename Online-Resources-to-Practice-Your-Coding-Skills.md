@@ -74,12 +74,18 @@ ___
 
 ## Ruby
 
-### Misc
+### Ruby
+- **[Try Ruby](http://tryruby.org/)** - IRB in your browser and step-by-step lessons
 - **[Ruby Koans](http://rubykoans.com/)** - Small exercises covering the core concepts of the Ruby language
 - **[Learn Ruby the Hard Way](http://learnrubythehardway.org/book/)** - learn the fundamentals with practical exercises
+- **[The Odin Project - Ruby](http://www.theodinproject.com/ruby-programming)** - Curated study guide referencing recommended online tutorials and ready-made practice projects
+- **[Why's Poignant Guide to Ruby](http://poignant.guide/book/chapter-3.html)** - A quirky dose of surreal literature, cartoon foxes and Ruby lesson in one
+
 
 ### Rails
 - **[Rails Tutorial](https://www.railstutorial.org/book)** - Learn and build a real-world Rails app from scratch
+- **[Rails Girls - Materials](http://railsgirls.com/materials)** - Resources for learning/practicing Rails
+- **[The Odin Project - Rails](http://www.theodinproject.com/ruby-on-rails)** - Curated study guide referencing recommended online tutorials and ready-made practice projects
 - **[Mackenzie Child - 12x12 challenge](https://mackenziechild.me/12-in-12/)** - Friendly videocasts to learn by creating clones of popular apps, e.g. Pinterest, Twitter
 
 ___
