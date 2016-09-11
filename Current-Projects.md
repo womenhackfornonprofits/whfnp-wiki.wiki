@@ -11,6 +11,7 @@
 * [Together in the UK](#tgiuk---together-in-the-uk)
 * [We Meet Django App](#we-meet-django-app)
 * [Novaledge Education](#novaledge-education)
+* [Time of your life](https://github.com/womenhackfornonprofits/whfnp-wiki/wiki/Current-Projects#time-of-your-life)
 
 
 # Pimp My Cause
