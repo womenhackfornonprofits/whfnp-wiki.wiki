@@ -8,7 +8,7 @@
 * [EmpowerHack Projects](#empowerhack-projects)
 * [OCD Action](#ocd-action)
 * [Barrier Breakers](#barrier-breakers)
-* [Together in the UK](#together-in-the-uk)
+* [Together in the UK](#tgiuk---together-in-the-uk)
 * [We Meet Django App](#we-meet-django-app)
 * [Novaledge Education](#novaledge-education)
 
