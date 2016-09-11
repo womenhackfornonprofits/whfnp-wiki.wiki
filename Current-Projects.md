@@ -216,3 +216,18 @@ TGIUK is a space for people who have come from outside the UK to live and work h
 #### Technology Stack
 |   Wordpress  |   CSS  | HTML |
 | :-----: |:------:| :---------:| 
+
+***
+# Time of your life
+
+Time Of Your Life wants to create a lifestyle aspirational website that supports and empowers women before, during and after the menopause. A site which is not just filled with dry, impersonal, medical facts but which shares expert advice, authentic voices, interviews, fashion and is funny, frank and kind. They want to de-stigmatise menopause as a disease and have an honest conversation about this totally natural time of women’s lives. 
+
+📢 *Come say "Hi!" in the [#time-of-your-life](https://whfnp.slack.com/messages/time-of-your-life) slack channel*.
+
+📝 [More Info](https://drive.google.com/drive/folders/0Bw1aIZcuiBCXRmo0TEFsbVFldDA)
+
+
+#### Technology Stack
+|   Wordpress  |   CSS  | HTML |
+| :-----: |:------:| :---------:| 
+
