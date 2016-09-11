@@ -1,8 +1,17 @@
-| [Pimp My Cause](#pimp-my-cause)|[Jaspal's Voice](#jaspals-voice)| [Women Hack For Non-Profits Internal Projects](#women-hack-for-non-profits) |[SEO London](#seo-london) |[Erehwon Django App](#erehwon) |
-| :----------------------------: |:------------------------------:| :----------------------------------:| :----------------------------------:|  :----------------------------------:|
+# Table of Contents
 
-| [EmpowerHack Projects](#empowerhack-projects)|[OCD Action](#ocd-action)| [Barrier Breakers](#barrier-breakers) | [Together in the UK](#together-in-the-uk) |[We Meet Django App](#we-meet-django-app) |
-| :----------------------------: |:------------------------------:| :----------------------------------:| :----------------------------------:|  :----------------------------------:|
+* [Pimp My Cause](#pimp-my-cause)
+* [Jaspal's Voice](#jaspals-voice)
+* [Women Hack For Non-Profits Internal Projects](#women-hack-for-non-profits)
+* [SEO London](#seo-london)
+* [Erehwon Django App](#erehwon)
+* [EmpowerHack Projects](#empowerhack-projects)
+* [OCD Action](#ocd-action)
+* [Barrier Breakers](#barrier-breakers)
+* [Together in the UK](#together-in-the-uk)
+* [We Meet Django App](#we-meet-django-app)
+* [Novaledge Education](#novaledge-education)
+
 
 # Pimp My Cause
 Pimp My Cause connects marketers, researchers, and innovators who wish to volunteer to good causes in need of innovative solutions. The organisation has successfully matchmade over 1,300 charities and volunteers since its inception in 2011.
@@ -35,6 +44,14 @@ Volunteers built the first version of the Jaspal's Voice website in a few short 
 
 
 ***
+
+# Novaledge Education
+Currently they are working on a non-profit project aimed at teaching children to code in Africa. They are seeking volunteers to help create and record educational videos to go compliment the lesson plans they are currently working on. Volunteers would be required to explain simple/introductory technical concepts and record tutorials on how to use Scratch to help the students understand and practice skills learns during the lessons.
+
+📣 *Come say "Hi!" in the [#novaledge-project](https://whfnp.slack.com/messages/whfnp-static-site/) slack channel*.
+
+***
+
 
 # Women Hack For Non-Profits
 We recently completed an overhaul of our original website in line with our rebrand, using modern tools and standards to create an engaging and responsive user experience.
@@ -199,6 +216,3 @@ TGIUK is a space for people who have come from outside the UK to live and work h
 #### Technology Stack
 |   Wordpress  |   CSS  | HTML |
 | :-----: |:------:| :---------:| 
-
-
-***
