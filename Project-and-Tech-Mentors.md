@@ -38,7 +38,12 @@ We have defined the following two roles, [Project Mentor/Lead](#project-mentorle
 * help volunteers find the information they need by googling, guiding volunteers on how to find the information they need in the future themselves and which sources are good to refer to (StackOverflow, official Django docs whichever is appropriate at the time)
 * let volunteers make mistakes and help them understand what went wrong and how to go from here
 
+##### In Slack
+
+* provide advice in Slack channels when consulted
+* share best practices, relevant articles and other information to help volunteers learn more about the certain technology you are mentoring
+* join in conversation to help decide on a best tool for a specific task
+* help volunteers with troubleshooting issues when they post error messages in a channel
+
 **Example responsibilities:**
 * Attend planning meetings when different projects involve topics within mentor's expertise
-* Attend in-person or virtual pairing sessions with junior volunteers who need help/guidance with mentor's expertise
-* Provide advice in Slack channels when consulted
