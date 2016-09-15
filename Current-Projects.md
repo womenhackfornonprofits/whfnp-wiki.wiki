@@ -228,7 +228,7 @@ Time Of Your Life wants to create a lifestyle aspirational website that supports
 #### Call for Help
 We need volunteers that can work on or want to learn: web development, wordpress development, HTML/SASS, web deployment, design & typography, wireframing, rapid prototyping, heroku, mailing list/newsletter management, google adwords
 
-and/or are interested in: women's health, female empowerment, spreading awareness, menopause, women's issues
+and/or are interested in: women's health, female empowerment, spreading awareness, menopause, women's issues, storytelling
 
 
 📝 [More Info](https://drive.google.com/drive/folders/0Bw1aIZcuiBCXRmo0TEFsbVFldDA) :octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/timeofyourlife)
