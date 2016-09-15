@@ -225,7 +225,13 @@ Time Of Your Life wants to create a lifestyle aspirational website that supports
 
 📢 *Come say "Hi!" in the [#time-of-your-life](https://whfnp.slack.com/messages/time-of-your-life) slack channel*.
 
-📝 [More Info](https://drive.google.com/drive/folders/0Bw1aIZcuiBCXRmo0TEFsbVFldDA)
+#### Call for Help
+We need volunteers that can work on or want to learn: web development, wordpress development, HTML/SASS, web deployment, design & typography, wireframing, rapid prototyping, heroku, mailing list/newsletter management, google adwords
+
+and/or are interested in: women's health, female empowerment, spreading awareness, menopause, women's issues
+
+
+📝 [More Info](https://drive.google.com/drive/folders/0Bw1aIZcuiBCXRmo0TEFsbVFldDA) :octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/timeofyourlife)
 
 
 #### Technology Stack
