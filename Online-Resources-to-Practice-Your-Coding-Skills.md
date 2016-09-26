@@ -2,8 +2,11 @@
 
 There are many resources to learn coding and specific programming languages. This is a resource that lists places you can get your hands dirty and practice as you go. Please feel free to update this with any new finds (exercises, tutorials, etc)!
 
-| [Intro to the Web](#intro-to-the-web)|[General](#general) | [HTML & CSS](#html--css) | [JavaScript](#javascript) |[Command Line](#command-line)| [Ruby](#ruby) | [Python](#python) | [Java](#java) | [PHP](#php) | [Shell scripting](#shell-scripting) | [Git & Github](#git--github)
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |:-: |
+| [Intro to the Web](#intro-to-the-web)|[General](#general) | [HTML & CSS](#html--css) | [JavaScript](#javascript) |[Command Line](#command-line)| [Ruby](#ruby) |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+
+| [Python](#python) | [Java](#java) | [PHP](#php) | [Shell scripting](#shell-scripting) | [Git & Github](#git--github)|
+|:-: | :-: | :-: | :-: |:-: |
 
 
 ## Intro to the Web
