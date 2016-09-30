@@ -26,7 +26,7 @@ ___
 - **[50 Free Books for Web Designers & Developers](https://speckyboy.com/2015/01/12/free-web-design-ebooks-2014/)** - Links for useful resources on HTML, CSS, JavaScript, as well as Git, UX, Design and Wireframe.
 
 ## HTML & CSS
-- **CSS Grid Layout (Coming Soon to  Browser Near you) [Grid by Example Videos](http://gridbyexample.com/video/)
+- **CSS Grid Layout (Coming Soon to  Browser Near you)** - [Grid by Example Videos](http://gridbyexample.com/video/)
 - **[From 0 to Front End Hero [Part 1]](https://medium.freecodecamp.com/from-zero-to-front-end-hero-part-1-7d4f7f0bff02)** - getting started with HTML & CSS and a great intro to some core concepts of web development.
 - **[Sass Tutorial](http://sass-lang.com/guide)** - Sass (a CSS pre-processor) introduction, usage and general concepts to get you started.
 - **[Introduction to Object Oriented CSS](https://www.smashingmagazine.com/2011/12/an-introduction-to-object-oriented-css-oocss/)** - Intro to OOCSS, what is it? Why should you use it? And how it can help improve code maintainability and website performance.
