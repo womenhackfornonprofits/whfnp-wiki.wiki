@@ -36,6 +36,8 @@ ___
 - **[Google Web Fundamentals](https://developers.google.com/web/fundamentals/getting-started/?hl=en)** - intro to a little bit of everything you need to know to make good web apps.
 - **[Flexbox Fundamentals Videos](http://flexbox.io/)** - intro to Flexbox in 13 videos. 
 
+## Web Accessibility
+- **[Accessibility Web Casts](https://www.youtube.com/watch?v=HtTyRajRuyY&index=6&list=PLNYkxOF6rcICWx0C9LVWWVqvHlYJyqw7g)** - Videos on accessibility issues, how to address them especially when using custom elements.
 ___
 
 ## JavaScript
