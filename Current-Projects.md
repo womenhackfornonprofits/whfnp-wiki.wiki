@@ -1,17 +1,17 @@
 # Table of Contents
 
-* [Pimp My Cause](#pimp-my-cause)
+* [Pimp My Cause](#pimp-my-cause)💻
 * [Jaspal's Voice](#jaspals-voice)
-* [Women Hack For Non-Profits Internal Projects](#women-hack-for-non-profits)
+* [Women Hack For Non-Profits Internal Projects](#women-hack-for-non-profits)💻
 * [SEO London](#seo-london)
-* [Erehwon Django App](#erehwon)
-* [EmpowerHack Projects](#empowerhack-projects)
-* [OCD Action](#ocd-action)
+* [Erehwon Django App](#erehwon)💻
+* [EmpowerHack Projects](#empowerhack-projects)💻
+* [OCD Action](#ocd-action)💻
 * [Barrier Breakers](#barrier-breakers)
-* [Together in the UK](#tgiuk---together-in-the-uk)
-* [We Meet Django App](#we-meet-django-app)
+* [Together in the UK](#tgiuk---together-in-the-uk)💻
+* [We Meet Django App](#we-meet-django-app)💻
 * [Novaledge Education](#novaledge-education)
-* [Time of your life](#time-of-your-life)
+* [Time of your life](#time-of-your-life)💻
 
 
 # Pimp My Cause
