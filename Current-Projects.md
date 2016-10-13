@@ -47,7 +47,9 @@ Volunteers built the first version of the Jaspal's Voice website in a few short 
 ***
 
 # Novaledge Education
-Currently they are working on a non-profit project aimed at teaching children to code in Africa. They are seeking volunteers to help create and record educational videos to go compliment the lesson plans they are currently working on. Volunteers would be required to explain simple/introductory technical concepts and record tutorials on how to use Scratch to help the students understand and practice skills learns during the lessons.
+Novaledge is currently working on a pilot project to improve digital literacy for under-privileged children in Africa. They want to start by using Scratch to teach the logic of coding and then perhaps focus on the use of HTML . They also have modules such as 'Digital Art' which they want to use to encourage children to see how technology is linked to Art.
+
+They are seeking volunteers to help create and record educational videos to go compliment the lesson plans they are currently working on. Volunteers would be required to explain simple/introductory technical concepts and record tutorials on how to use Scratch to help the students understand and practice skills learns during the lessons.
 
 📣 *Come say "Hi!" in the [#novaledge-project](https://whfnp.slack.com/messages/whfnp-static-site/) slack channel*.
 
