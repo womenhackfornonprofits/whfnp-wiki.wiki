@@ -17,7 +17,7 @@
 
 **Great Resources**
 
-- [Online, Hands-On Coding Practice](Online-Resources-to-Practice-Your-Coding-Skills)
+- [Online, Hands-On Coding Practice](Online-Resources-to-Learn-and-Practice-Your-Coding-Skills)
 - [Blogs We Like](Blogs-We-Like)
 - [Companies We Like](Companies-We-Like)
 - [Podcasts We Like](Podcasts-We-Like)
