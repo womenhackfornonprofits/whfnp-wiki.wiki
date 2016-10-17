@@ -13,7 +13,6 @@ There are many resources to learn coding and specific programming languages. Thi
 - [Getting started with the web](https://developer.mozilla.org/en-US/Learn/Getting_started_with_the_web/How_the_Web_works)
 
 ## Git & Github
-- [Complete beginner Git & Github mini course](http://cubcats.teachable.com/p/introduction-to-git-github)
 - [Become a Git Guru](https://www.atlassian.com/git/tutorials) - Attlassian Git tutorials and very thorough explanations
 - [Try Git](https://try.github.io/levels/1/challenges/1) - Interactive git tutorial
 
