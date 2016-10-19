@@ -243,7 +243,7 @@ and/or are interested in: women's health, female empowerment, spreading awarenes
 
 # Earthlinks
 
-Earthlinks is a social platform for socially beneficial projects and causes, big or small. It is a platform to help provide all available tools that are needed for organisations, communities and individuals with common interests to find each other, connect and make a difference together.
+Earthlinks, a independent project driven by Wanessa Rudmer, is an idea for a new social platform for socially beneficial projects and causes, big or small. It is a platform to help provide all available tools that are needed for organisations, communities and individuals with common interests to find each other, connect and make a difference together.
 
 📢 *Come say "Hi!" in the [#earthlinks](https://whfnp.slack.com/messages/earthlinks/) slack channel*.
 
