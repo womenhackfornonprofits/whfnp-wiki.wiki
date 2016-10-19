@@ -160,8 +160,7 @@ Note that EmpowerHack are a separate organisation that we partner with, teams ar
 
 📢 *Come say "Hi!" in WHFNP's own [#empowerhack](https://whfnp.slack.com/messages/empowerhack/) slack channel*
 
-💻 [WHFNP Latest Pitch Slides (HaBaby, VocApp, Hub)](https://docs.google.com/presentation/d/1Qc3OTbZYdvcmSbv3k7PSqrNpQyh6f02_iIfmEHJH2gc/edit?usp=sharing) | 
-📝 [More Info](https://docs.google.com/document/d/1g45uZf45mrj59waO_1yCe-vPDcHFS3246Eng5gIIJFU/edit) |
+📝 [More Info](http://empowerhack.com) |
 :octocat: [EmpowerHack on GitHub](https://github.com/empowerhack) 
 
 #### Technology Stack
