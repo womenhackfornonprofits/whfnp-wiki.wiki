@@ -12,7 +12,7 @@
 * [We Meet Django App](#we-meet-django-app)💻
 * [Novaledge Education](#novaledge-education)
 * [Time of your life](#time-of-your-life)💻
-
+* [Earthlinks](#earthlinks)💻
 
 # Pimp My Cause
 Pimp My Cause connects marketers, researchers, and innovators who wish to volunteer to good causes in need of innovative solutions. The organisation has successfully matchmade over 1,300 charities and volunteers since its inception in 2011.
@@ -240,3 +240,28 @@ and/or are interested in: women's health, female empowerment, spreading awarenes
 |   Wordpress  |   CSS  | HTML |
 | :-----: |:------:| :---------:| 
 
+***
+
+# Earthlinks
+
+Earthlinks is a social platform for socially beneficial projects and causes, big or small. It is a platform to help provide all available tools that are needed for organisations, communities and individuals with common interests to find each other, connect and make a difference together.
+
+📢 *Come say "Hi!" in the [#earthlinks](https://whfnp.slack.com/messages/earthlinks/) slack channel*.
+
+📝 [More Info](http://bit.ly/whfnp-earthlinks)
+:octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/earthlinks) 
+
+#### Technology Stack
+
+TBC - new project needing volunteers. But assuming the following:
+
+|   Ruby/Rails  |   CSS  | HTML |
+| :-----: |:------:| :---------:| 
+
+#### Call for Help
+
+* Project manager
+* UX analysts / designers
+* Frontend developers (HTML/CSS/JS)
+* Ruby/Rails developer tech lead
+* Ruby/Rails developers (all levels)
