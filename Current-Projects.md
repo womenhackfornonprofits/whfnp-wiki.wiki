@@ -259,7 +259,6 @@ TBC - new project needing volunteers. But assuming the following:
 
 #### Call for Help
 
-* Project manager
 * UX analysts / designers
 * Frontend developers (HTML/CSS/JS)
 * Ruby/Rails developer tech lead
