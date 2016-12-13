@@ -1,5 +1,5 @@
-| [Fashion Revolution Wall](#fashion-revolution-wall)|[Findacure](#findacure) |
-| :----------------------------: |:------------------------------:|
+| [Fashion Revolution Wall](#fashion-revolution-wall)|[Findacure](#findacure) | [Women Hack for Non-Profits](#women-hack-for-non-profits) |
+| :----------------------------: |:------------------------------:|:------------------------------:|
 
 # Fashion Revolution Wall
 
@@ -29,3 +29,19 @@ WHFNP volunteers built a new page on Findacure's Wordpress website to display me
 | :-----: |
 
 [Visit the website](http://www.findacure.org.uk)
+
+
+# Women Hack For Non-Profits
+We recently completed an overhaul of our original website in line with our rebrand, using modern tools and standards to create an engaging and responsive user experience.
+
+We are currently working on powering it by a custom CMS and as a future phase, integrate it with an API that provides data surrounding our volunteers and non-profits.
+
+📣 *Come say "Hi!" in the [#whfnp-static-site](https://whfnp.slack.com/messages/whfnp-static-site/) slack channel*.
+
+:octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/whfnp) 
+
+### Client Side
+|   HTML  |   Sass | 
+| :-----: |:------:| 
+
+*** 
