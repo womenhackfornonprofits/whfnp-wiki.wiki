@@ -20,7 +20,7 @@ WHFNP volunteers are tackling a website rebuild project for this charity to mode
 
 📣 *Come say "Hi!" in the [#pimp-my-cause-rebuild](https://whfnp.slack.com/messages/pimp-my-cause-rebuild/) slack channel*.
 
-:octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/pimpmycause-rebuild)
+:octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/pimp-my-cause-django)
 
 #### Technology Stack
 |   HTML  |   Sass  | JavaScript | Django | Python |    Heroku     |
