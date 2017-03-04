@@ -17,6 +17,7 @@ There are many resources to learn coding and specific programming languages. Thi
 - [Try Git](https://try.github.io/levels/1/challenges/1) - Interactive git tutorial
 
 ## General
+- **[Learn To Code London](http://www.learn-to-code-london.co.uk/)** - Coding Courses, Promo Codes, Tutorials and more!
 - **[Codecademy](http://www.codecademy.com)** - Interactive coding lessons in many languages.
 - **[Exercism](http://exercism.io/)** - Download and solve practice problems in nearly 30 different languages, can receive feedback on submissions, for newbies and experienced programmers.
 - **[Odin free courses](http://www.theodinproject.com/courses)** - Step by step hands-on courses walking you through Web Development A-Z.
