@@ -1,17 +1,12 @@
 # Table of Contents
 
 * [Pimp My Cause](#pimp-my-cause)💻
-* [Jaspal's Voice](#jaspals-voice)
 * [SEO London](#seo-london)
 * [Erehwon Django App](#erehwon)💻
 * [EmpowerHack Projects](#empowerhack-projects)💻
 * [OCD Action](#ocd-action)💻
-* [Barrier Breakers](#barrier-breakers)
 * [Together in the UK](#tgiuk---together-in-the-uk)💻
 * [We Meet Django App](#we-meet-django-app)💻
-* [The Elimu Foundation](#the-elimu-foundation)
-* [Time of your life](#time-of-your-life)💻
-* [Earthlinks](#earthlinks)💻
 
 # Pimp My Cause
 Pimp My Cause connects marketers, researchers, and innovators who wish to volunteer to good causes in need of innovative solutions. The organisation has successfully matchmade over 1,300 charities and volunteers since its inception in 2011.
@@ -26,33 +21,6 @@ WHFNP volunteers are tackling a website rebuild project for this charity to mode
 |   HTML  |   Sass  | JavaScript | Django | Python |    Heroku     |
 | :-----: |:-------:| :--------: |:-----: |:------:| :------------:|
 
-
-
-***
-
-# Jaspals Voice
-Susan Graham was inspired to create Jaspal's Voice after her sister contracted Motor Neurone Disease and subsequently lost her voice to the disease. Jaspal's Voice aims to collate and review communication devices for those suffering from MND, by providing a catalogue of devices with user-generated reviews and tips.
-
-Volunteers built the first version of the Jaspal's Voice website in a few short weeks, using Java, the Play framework, and Amazon Web Services. The team​ has also been hard at work on an Android app (soon to be launched) that will provide an easy means of communication and education for people afflicted with or interested in learning more about the disease.
-
-:octocat:[Visit the android app repo](https://github.com/anikiki/JaspalsVoice)
-
-#### Technology Stack
-|   HTML  |   CSS  | JavaScript |   Sketch   |  Java   |  Play  |    AWS     |
-| :-----: |:------:| :---------:| :---------:| :-----: |:------:| :---------:|
-
-
-
-***
-
-# The Elimu Foundation
-The Elimu Foundation is currently working on a pilot project to improve digital literacy for under-privileged children in Africa. They want to start by using Scratch to teach the logic of coding and then perhaps focus on the use of HTML . They also have modules such as 'Digital Art' which they want to use to encourage children to see how technology is linked to Art.
-
-They are seeking volunteers to help create and record educational videos to go compliment the lesson plans they are currently working on. Volunteers would be required to explain simple/introductory technical concepts and record tutorials on how to use Scratch to help the students understand and practice skills learns during the lessons.
-
-📣 *Come say "Hi!" in the [#elimu-foundation](https://whfnp.slack.com/messages/elimu-foundation/) slack channel*.
-
-***
 
 # We Meet Django App
 
@@ -162,24 +130,6 @@ A collaborative, youth­led project aiming to make use of digital technology to 
 | :-----: |:------:| :---------:| :---------:|:------:| :---------:| :---------:|
 
 
-***
-
-
-# Barrier Breakers
-
-Prototype of an interactive gaming experience for 15-18 year old girls, incorporating Barrier Breakers’ soft skills development process (BBM®) within a fun, inspirational game environment in which girls are encouraged to discover and follow their own path in life, and where they can receive accreditation for the soft skills they develop during the game.
-
-📢 *Come say "Hi!" in the [#barrierbreakers](https://whfnp.slack.com/messages/barrierbreakers/) slack channel*.
-
-📝 [More info](http://bit.ly/261hbpr) |
-💻 [Pitch video](https://www.youtube.com/watch?v=IpHj5gj0OaI&list=PLxUyHPwBhzDQX00KMJGs4ir_4TfAbtAbc) |
-:octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/barrierbreakers) 
-
-#### Technology Stack
-
-TBC - currently in conceptual stages. Need UX, designers, project managers
-
-***
 
 # TGIUK - Together in the UK
 
@@ -195,46 +145,3 @@ TGIUK is a space for people who have come from outside the UK to live and work h
 | :-----: |:------:| :---------:| 
 
 ***
-# Time of your life
-
-Time Of Your Life wants to create a lifestyle aspirational website that supports and empowers women before, during and after the menopause. A site which is not just filled with dry, impersonal, medical facts but which shares expert advice, authentic voices, interviews, fashion and is funny, frank and kind. They want to de-stigmatise menopause as a disease and have an honest conversation about this totally natural time of women’s lives. 
-
-📢 *Come say "Hi!" in the [#time-of-your-life](https://whfnp.slack.com/messages/time-of-your-life) slack channel*.
-
-#### Call for Help
-We need volunteers that can work on or want to learn: web development, wordpress development, HTML/SASS, web deployment, design & typography, wireframing, rapid prototyping, heroku, mailing list/newsletter management, google adwords
-
-and/or are interested in: women's health, female empowerment, spreading awareness, menopause, women's issues, storytelling
-
-
-📝 [More Info](https://drive.google.com/drive/folders/0Bw1aIZcuiBCXRmo0TEFsbVFldDA) :octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/timeofyourlife)
-
-
-#### Technology Stack
-|   Wordpress  |   CSS  | HTML |
-| :-----: |:------:| :---------:| 
-
-***
-
-# Earthlinks
-
-Earthlinks, a independent project driven by Wanessa Rudmer, is an idea for a new social platform for socially beneficial projects and causes, big or small. It is a platform to help provide all available tools that are needed for organisations, communities and individuals with common interests to find each other, connect and make a difference together.
-
-📢 *Come say "Hi!" in the [#earthlinks](https://whfnp.slack.com/messages/earthlinks/) slack channel*.
-
-📝 [More Info](http://bit.ly/whfnp-earthlinks)
-:octocat: [Visit the GitHub repo](https://github.com/womenhackfornonprofits/earthlinks) 
-
-#### Technology Stack
-
-TBC - new project needing volunteers. But assuming the following:
-
-|   Ruby/Rails  |   CSS  | HTML |
-| :-----: |:------:| :---------:| 
-
-#### Call for Help
-
-* UX analysts / designers
-* Frontend developers (HTML/CSS/JS)
-* Ruby/Rails developer tech lead
-* Ruby/Rails developers (all levels)
